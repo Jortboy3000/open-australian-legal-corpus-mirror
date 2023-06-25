@@ -27,12 +27,4 @@ task_categories:
 task_ids:
 - language-modeling
 - masked-language-modeling
-dataset_info:
-  features:
-    - name: text
-      dtype: string
-    - name: type
-      dtype: string
-    - name: type
-      dtype: string
 ---
