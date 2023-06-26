@@ -60,6 +60,8 @@ The below table shows the types of documents taken from each source and the date
 | Western Australian Legislation | 25 June 2023 | <ul><li>The most recent versions of all in force acts (primary legislation); and</li> <li>The most recent versions of all in force subsidiary legislation (secondary legislation).</li></ul> |
 | South Australian Legislation | 30 November 2022 | <ul><li>The most recent versions of all in force acts (primary legislation); and</li> <li>The most recent versions of all in force proclamations, policies and regulations (secondary legislation).</li></ul> |
 | Tasmanian Legislation | 25 June 2023 | <ul><li>The most recent versions of all in force acts (primary legislation); and</li> <li>The most recent versions of all in force statutory rules (secondary legislation).</li></ul> |
+
+The code used to create the Corpus is available on the GitHub repository [umarbutler/open-australian-legal-corpus-creator](https://github.com/umarbutler/open-australian-legal-corpus-creator).
 ## Licence 📄
 The Corpus itself is licensed under a [Creative Commons Attribution 4.0 International Licence](https://creativecommons.org/licenses/by/4.0/), which permits use, sharing, adaptation, distribution and reproduction in any medium or format, on the condition that you give appropriate credit to the original author and the source, provide a link to the Creative Commons licence, and indicate if changes were made.
 
