@@ -66,7 +66,7 @@ The Corpus is stored in [corpus.jsonl](corpus.jsonl), a json lines file where ea
 | citation | The title of the document with, in the case of the legislation and bills, an abbreviated form of the document's jurisdiction enclosed in parentheses appended. |
 | url | A hyperlink to the document. |
 
-## Data Collection 📥
+## Collection 📥
 Documents were sourced from the [Federal Register of Legislation](https://www.legislation.gov.au/), [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search), [NSW Legislation](https://legislation.nsw.gov.au/), [Queensland Legislation](https://www.legislation.qld.gov.au/), [Western Australian Legislation](https://www.legislation.wa.gov.au/), [South Australian Legislation](https://www.legislation.sa.gov.au/) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/). Unfortunately, due to copyright restrictions as well as refusals to grant permission to scrape their websites, the [High Court of Australia](https://eresources.hcourt.gov.au/), [Victorian Legislation](https://www.legislation.vic.gov.au/copyright), [ACT Legislation](https://www.legislation.act.gov.au) and [NT Legislation](https://legislation.nt.gov.au/) databases could not be incorporated into the Corpus.
 
 The text of these documents were extracted using [inscriptis](https://github.com/weblyzard/inscriptis) or, in the case of the [South Australian Legislation](https://www.legislation.sa.gov.au/) database which was provided as an archive of rtf files, [striprtf](https://github.com/joshy/striprtf). No post-processing was applied.
