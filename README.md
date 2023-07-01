@@ -45,8 +45,8 @@ The Corpus is stored in [corpus.jsonl](corpus.jsonl), a json lines file where ea
 | --- | --- |
 | text | The UTF-8 encoded text of the document. |
 | type | The type of the document. Possible values are `primary_legislation`, `secondary_legislation`, `bill` and `decision`. |
-| url | A hyperlink to the document. |
 | source | The source of the document. Possible values are `federal_register_of_legislation`, `federal_court_of_australia`, `nsw_legislation`, `queensland_legislation`, `western_australian_legislation`, `south_australian_legislation` and `tasmanian_legislation`. |
+| url | A hyperlink to the document. |
 
 ## Data Collection 📥
 Documents were sourced from the [Federal Register of Legislation](https://www.legislation.gov.au/), [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search), [NSW Legislation](https://legislation.nsw.gov.au/), [Queensland Legislation](https://www.legislation.qld.gov.au/), [Western Australian Legislation](https://www.legislation.wa.gov.au/), [South Australian Legislation](https://www.legislation.sa.gov.au/) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/). Unfortunately, due to copyright restrictions as well as refusals to grant permission to scrape their websites, the [High Court of Australia](https://eresources.hcourt.gov.au/), [Victorian Legislation](https://www.legislation.vic.gov.au/copyright), [ACT Legislation](https://www.legislation.act.gov.au) and [NT Legislation](https://legislation.nt.gov.au/) databases could not be incorporated into the Corpus.
