@@ -78,15 +78,6 @@ With regard to documents from the [Federal Court of Australia](https://www.fedco
 
 The unabridged version of this licence is available [here](LICENCE.md). 
 
-## Acknowledgements 🙏
-In the spirit of reconciliation, the author acknowledges the Traditional Custodians of Country throughout Australia and their connections to land, sea and community. He pays his respect to their Elders past and present and extends that respect to all Aboriginal and Torres Strait Islander peoples today.
-
-The author thanks the [Federal Register of Legislation](https://www.legislation.gov.au/), [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search), [NSW Legislation](https://legislation.nsw.gov.au/), [Queensland Legislation](https://www.legislation.qld.gov.au/), [Western Australian Legislation](https://www.legislation.wa.gov.au/) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/) for all granting him permission to scrape their websites, as well as [South Australian Legislation](https://www.legislation.sa.gov.au/) for providing him with a copy of their legislative database.
-
-The author also thanks the makers of [Visual Studio Code](https://github.com/microsoft/vscode), [Python](https://github.com/python/cpython), [Jupyter Notebook](https://github.com/jupyter/notebook), [urllib3](https://github.com/urllib3/urllib3), [certifi](https://github.com/certifi/python-certifi), [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/), [lxml](https://github.com/lxml/lxml), [inscriptis](https://github.com/weblyzard/inscriptis), [striprtf](https://github.com/joshy/striprtf) and [pytz](https://github.com/stub42/pytz), as well as the creators of the [pile-of-law](https://huggingface.co/datasets/pile-of-law/pile-of-law) corpus which served as a large source of inspiration for this project.
-
-Finally, the author is eternally grateful for the endless support of his wife and her willingness to put up with many a late night spent writing code and quashing bugs.
-
 ## Citation 🔖
 If you rely on the Corpus, please cite:
 ```bibtex
@@ -100,3 +91,12 @@ If you rely on the Corpus, please cite:
     url = {https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus}
 }
 ```
+
+## Acknowledgements 🙏
+In the spirit of reconciliation, the author acknowledges the Traditional Custodians of Country throughout Australia and their connections to land, sea and community. He pays his respect to their Elders past and present and extends that respect to all Aboriginal and Torres Strait Islander peoples today.
+
+The author thanks the [Federal Register of Legislation](https://www.legislation.gov.au/), [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search), [NSW Legislation](https://legislation.nsw.gov.au/), [Queensland Legislation](https://www.legislation.qld.gov.au/), [Western Australian Legislation](https://www.legislation.wa.gov.au/) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/) for all granting him permission to scrape their websites, as well as [South Australian Legislation](https://www.legislation.sa.gov.au/) for providing him with a copy of their legislative database.
+
+The author also thanks the makers of [Visual Studio Code](https://github.com/microsoft/vscode), [Python](https://github.com/python/cpython), [Jupyter Notebook](https://github.com/jupyter/notebook), [urllib3](https://github.com/urllib3/urllib3), [certifi](https://github.com/certifi/python-certifi), [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/), [lxml](https://github.com/lxml/lxml), [inscriptis](https://github.com/weblyzard/inscriptis), [striprtf](https://github.com/joshy/striprtf) and [pytz](https://github.com/stub42/pytz), as well as the creators of the [pile-of-law](https://huggingface.co/datasets/pile-of-law/pile-of-law) corpus which served as a large source of inspiration for this project.
+
+Finally, the author is eternally grateful for the endless support of his wife and her willingness to put up with many a late night spent writing code and quashing bugs.
