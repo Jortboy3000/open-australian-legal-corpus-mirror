@@ -69,6 +69,23 @@ The below table shows the types of documents taken from each source and the date
 
 The code used to collect these documents and create the Corpus can be found [here](https://github.com/umarbutler/open-australian-legal-corpus-creator).
 
+## Changelog 🔄
+All notable changes to the Corpus will be documented here. The format of this changelog is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+
+### 2.0.0 - 2023-07-01
+#### Added
+- Added the `citation` field to the Corpus.
+- Added this changelog.
+
+#### Changed
+- Recollected the Corpus on 1 July 2023.
+
+### 1.0.0 - 2023-06-25
+#### Added
+- Added 97,750 texts collected from the [Federal Register of Legislation](https://www.legislation.gov.au/), [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search), [NSW Legislation](https://legislation.nsw.gov.au/), [Queensland Legislation](https://www.legislation.qld.gov.au/), [Western Australian Legislation](https://www.legislation.wa.gov.au/), [South Australian Legislation](https://www.legislation.sa.gov.au/) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/).
+- Created the `text`, `type`, `source` and `url` fields of the corpus.
+
 ## Licence 📄
 The Corpus itself is licensed under a [Creative Commons Attribution 4.0 International Licence](https://creativecommons.org/licenses/by/4.0/), which permits use, sharing, adaptation, distribution and reproduction in any medium or format, on the condition that you give appropriate credit to the original author and the source, provide a link to the Creative Commons licence, and indicate if changes were made.
 
