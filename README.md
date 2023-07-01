@@ -46,7 +46,6 @@ The Corpus is stored in [corpus.jsonl](corpus.jsonl), a json lines file where ea
 | text | The UTF-8 encoded text of the document. |
 | type | The type of the document. Possible values are `primary_legislation`, `secondary_legislation`, `bill` and `decision`. |
 | source | The source of the document. Possible values are `federal_register_of_legislation`, `federal_court_of_australia`, `nsw_legislation`, `queensland_legislation`, `western_australian_legislation`, `south_australian_legislation` and `tasmanian_legislation`. |
-| citation | The title of the document with, in the case of the legislation and bills, an abbreviated form of the document's jurisdiction enclosed in parentheses appended. |
 | url | A hyperlink to the document. |
 
 ## Data Collection 📥
@@ -93,7 +92,7 @@ If you rely on the Corpus, please cite:
     year = {2023},
     title = {Open Australian Legal Corpus},
     publisher = {Hugging Face},
-    version = {2.0.0},
+    version = {1.0.0},
     doi = {10.57967/hf/0812},
     url = {https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus}
 }
