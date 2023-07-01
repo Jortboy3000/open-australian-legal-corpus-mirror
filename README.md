@@ -9,7 +9,7 @@ annotations_creators:
 - no-annotation
 language_creators:
 - found
-language_details: "en-AU, en-GB"
+language_details: en-AU, en-GB
 pretty_name: Open Australian Legal Corpus
 size_categories:
 - 10K<n<100K
@@ -27,33 +27,53 @@ task_categories:
 task_ids:
 - language-modeling
 - masked-language-modeling
+dataset_info:
+  features:
+  - name: text
+    dtype: string
+  - name: type
+    dtype: string
+  - name: source
+    dtype: string
+  - name: citation
+    dtype: string
+  - name: url
+    dtype: string
+  config_name: train
+  splits:
+  - name: train
+    num_bytes: 5218338572
+    num_examples: 98712
+  download_size: 5268469144
+  dataset_size: 5218338572
 ---
+<!-- To update the above `dataset_info` section, please run the following command: `datasets-cli test open_australian_legal_corpus.py --save_info --all_configs`. -->
 
 # **Open Australian Legal Corpus ‍⚖️**
 <a href="https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus" alt="Release"><img src="https://img.shields.io/badge/release-v2.0.0-green"></a>
 
 The Open Australian Legal Corpus is the first and only multijurisdictional open corpus of Australian legislative and judicial documents.
 
-Comprised of 97,750 texts totalling over 40 million lines and 500 million tokens, the Corpus includes almost every in force statute and regulation in the Commonwealth, New South Wales, Queensland, Western Australia, South Australia, Tasmania and Norfolk Island, in addition to thousands of bills and tens of thousands of court and tribunal decisions.
+Comprised of 98,712 texts totalling over 40 million lines and 500 million tokens, the Corpus includes almost every in force statute and regulation in the Commonwealth, New South Wales, Queensland, Western Australia, South Australia, Tasmania and Norfolk Island, in addition to thousands of bills and tens of thousands of court and tribunal decisions.
 
 As the largest free and open dataset of its kind to-date, the Corpus is intended to progress the burgeoning field of legal AI research in Australia by allowing researchers to pretrain and finetune machine learning models for downstream natural language processing tasks applied to the Australian legal domain such as document classification, summarisation, information retrieval and question answering.
 
 To ensure its accessibility to as wide an audience as possible, the Corpus and all of its documents are distributed under permissive licences that allow for both commercial and non-commercial usage (see the [Licence 📄](LICENCE.md)).
 
 ## Statistics 📊
-The Corpus is comprised of 97,750 documents, totalling 44,541,507 lines and 549,092,147 tokens.
+The Corpus is comprised of 98,712 documents totalling 45,371,317 lines and 554,052,814 tokens.
 
-A breakdown of the number of documents by source and type is provided below:
+A breakdown of the number of documents by type and source is provided below:
 | Source                          |   Primary Legislation |   Secondary Legislation |   Bill |   Decision |   **Total** |
 |:--------------------------------|----------------------:|------------------------:|-------:|-----------:|--------:|
-| Federal Register of Legislation |                  3,389 |                   25,520 |   5,039 |          0 |**33,948**|
-| Federal Court of Australia      |                     0 |                       0 |      0 |      55,586 |**55,586**|
-| NSW Legislation                 |                   879 |                     804 |      0 |          0 |**1,683**|
-| Queensland Legislation          |                   565 |                     431 |    384 |          0 |**1,380**|
-| Western Australian Legislation  |                   813 |                     753 |      0 |          0 |**1,566**|
+| Federal Register of Legislation |                  3,400 |                   25,596 |   5,999 |          0 |**34,995**|
+| Federal Court of Australia      |                     0 |                       0 |      0 |      55,508 |**55,508**|
+| NSW Legislation                 |                   879 |                     805 |      0 |          0 |**1,684**|
+| Queensland Legislation          |                   565 |                     434 |    385 |          0 |**1,384**|
+| Western Australian Legislation  |                   811 |                     754 |      0 |          0 |**1,565**|
 | South Australian Legislation    |                   560 |                     493 |      0 |          0 |**1,053**|
-| Tasmanian Legislation           |                   862 |                    1,672 |      0 |          0 |**2,534**|
-| **Total**                           |**7,068**|**29,673**|**5,423**|**55,586**|**97,750**|
+| Tasmanian Legislation           |                   856 |                    1,667 |      0 |          0 |**2,523**|
+| **Total**                           |**7,071**|**29,749**|**6,384**|**55,508**|**98,712**|
 
 ## Structure 🗂️
 The Corpus is stored in [corpus.jsonl](corpus.jsonl), a json lines file where each line represents a document consisting of four keys:
