@@ -40,7 +40,22 @@ As the largest free and open dataset of its kind to-date, the Corpus is intended
 
 To ensure its accessibility to as wide an audience as possible, the Corpus and all of its documents are distributed under permissive licences that allow for both commercial and non-commercial usage (see the [Licence 📄](LICENCE.md)).
 
-## Data Structure 🗂️
+## Statistics 📊
+The Corpus is comprised of 97,750 documents, totalling 44,541,507 lines and 549,092,147 tokens.
+
+A breakdown of the number of documents by source and type is provided below:
+| Source                          |   Primary Legislation |   Secondary Legislation |   Bill |   Decision |   **Total** |
+|:--------------------------------|----------------------:|------------------------:|-------:|-----------:|--------:|
+| Federal Register of Legislation |                  3,389 |                   25,520 |   5,039 |          0 |**33,948**|
+| Federal Court of Australia      |                     0 |                       0 |      0 |      55,586 |**55,586**|
+| NSW Legislation                 |                   879 |                     804 |      0 |          0 |**1,683**|
+| Queensland Legislation          |                   565 |                     431 |    384 |          0 |**1,380**|
+| Western Australian Legislation  |                   813 |                     753 |      0 |          0 |**1,566**|
+| South Australian Legislation    |                   560 |                     493 |      0 |          0 |**1,053**|
+| Tasmanian Legislation           |                   862 |                    1,672 |      0 |          0 |**2,534**|
+| **Total**                           |**7,068**|**29,673**|**5,423**|**55,586**|**97,750**|
+
+## Structure 🗂️
 The Corpus is stored in [corpus.jsonl](corpus.jsonl), a json lines file where each line represents a document consisting of four keys:
 
 | Key | Description |
