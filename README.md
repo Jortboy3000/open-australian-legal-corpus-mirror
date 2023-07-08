@@ -76,7 +76,7 @@ A breakdown of the number of documents by type and source is provided below:
 | **Total**                           |**7,071**|**29,749**|**6,384**|**55,508**|**98,712**|
 
 ## Structure 🗂️
-The Corpus is stored in [corpus.jsonl](corpus.jsonl), a json lines file where each line represents a document consisting of four keys:
+The Corpus is stored in [corpus.jsonl](corpus.jsonl), a json lines file where each line represents a document consisting of five keys:
 
 | Key | Description |
 | --- | --- |
