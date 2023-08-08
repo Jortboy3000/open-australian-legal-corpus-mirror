@@ -104,32 +104,6 @@ The below table shows the types of documents taken from each source and the date
 
 The code used to collect these documents and create the Corpus can be found [here](https://github.com/umarbutler/open-australian-legal-corpus-creator).
 
-## Changelog 🔄
-All notable changes to the Corpus will be documented here. The format of this changelog is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
-
-
-### 2.0.0 - 2023-07-01
-#### Added
-- Added the `citation` field to the Corpus.
-- Added this changelog.
-
-#### Changed
-- Recollected the Corpus on 1 July 2023.
-
-### 1.0.0 - 2023-06-25
-#### Added
-- Added 97,750 texts collected from the [Federal Register of Legislation](https://www.legislation.gov.au/), [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search), [NSW Legislation](https://legislation.nsw.gov.au/), [Queensland Legislation](https://www.legislation.qld.gov.au/), [Western Australian Legislation](https://www.legislation.wa.gov.au/), [South Australian Legislation](https://www.legislation.sa.gov.au/) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/).
-- Created the `text`, `type`, `source` and `url` fields of the corpus.
-
-## Licence 📄
-The Corpus itself is licensed under a [Creative Commons Attribution 4.0 International Licence](https://creativecommons.org/licenses/by/4.0/), which permits use, sharing, adaptation, distribution and reproduction in any medium or format, on the condition that you give appropriate credit to the original author and the source, provide a link to the Creative Commons licence, and indicate if changes were made.
-
-Documents sourced from the [Federal Register of Legislation](https://www.legislation.gov.au/Content/Disclaimer#copyright), [NSW Legislation](https://legislation.nsw.gov.au/copyright), [Queensland Legislation](https://www.legislation.qld.gov.au/copyright), [Western Australian Legislation](https://www.legislation.wa.gov.au/legislation/statutes.nsf/copyright.html), [South Australian Legislation](https://www.legislation.sa.gov.au/copyright) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/copyrightanddisclaimer) were also all licensed under a [Creative Commons Attribution 4.0 International Licence](https://creativecommons.org/licenses/by/4.0/) at the time of their inclusion in the Corpus. They require specific wordings to be used for attribution, which are provided [here](LICENCE.md). 
-
-With regard to documents from the [Federal Court of Australia](https://www.fedcourt.gov.au/copyright), at the time of scraping, their licence permitted users to download, display, print and reproduce material in an unaltered form for personal, non-commercial use or use within their organisation. It also permitted judgements and decisions or excerpts thereof to be reproduced or published in an unaltered form (including for commercial use), provided that they are acknowledged to be judgements or decisions of the Court or Tribunal, any commentary, head notes or additional information added is clearly attributed to the publisher or organisation and not the Court or Tribunals, and the source from which the judgement was copied is acknowledged.
-
-The unabridged version of this licence is available [here](LICENCE.md). 
-
 ## Citation 🔖
 If you rely on the Corpus, please cite:
 ```bibtex
@@ -152,3 +126,28 @@ The author thanks the [Federal Register of Legislation](https://www.legislation.
 The author also thanks the makers of [Visual Studio Code](https://github.com/microsoft/vscode), [Python](https://github.com/python/cpython), [Jupyter Notebook](https://github.com/jupyter/notebook), [urllib3](https://github.com/urllib3/urllib3), [certifi](https://github.com/certifi/python-certifi), [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/), [lxml](https://github.com/lxml/lxml), [inscriptis](https://github.com/weblyzard/inscriptis), [striprtf](https://github.com/joshy/striprtf) and [pytz](https://github.com/stub42/pytz), as well as the creators of the [pile-of-law](https://huggingface.co/datasets/pile-of-law/pile-of-law) corpus which served as a large source of inspiration for this project.
 
 Finally, the author is eternally grateful for the endless support of his wife and her willingness to put up with many a late night spent writing code and quashing bugs.
+
+## Changelog 🔄
+All notable changes to the Corpus will be documented here. The format of this changelog is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+### 2.0.0 - 2023-07-01
+#### Added
+- Added the `citation` field to the Corpus.
+- Added this changelog.
+
+#### Changed
+- Recollected the Corpus on 1 July 2023.
+
+### 1.0.0 - 2023-06-25
+#### Added
+- Added 97,750 texts collected from the [Federal Register of Legislation](https://www.legislation.gov.au/), [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search), [NSW Legislation](https://legislation.nsw.gov.au/), [Queensland Legislation](https://www.legislation.qld.gov.au/), [Western Australian Legislation](https://www.legislation.wa.gov.au/), [South Australian Legislation](https://www.legislation.sa.gov.au/) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/).
+- Created the `text`, `type`, `source` and `url` fields of the corpus.
+
+## Licence 📄
+The Corpus itself is licensed under a [Creative Commons Attribution 4.0 International Licence](https://creativecommons.org/licenses/by/4.0/), which permits use, sharing, adaptation, distribution and reproduction in any medium or format, on the condition that you give appropriate credit to the original author and the source, provide a link to the Creative Commons licence, and indicate if changes were made.
+
+Documents sourced from the [Federal Register of Legislation](https://www.legislation.gov.au/Content/Disclaimer#copyright), [NSW Legislation](https://legislation.nsw.gov.au/copyright), [Queensland Legislation](https://www.legislation.qld.gov.au/copyright), [Western Australian Legislation](https://www.legislation.wa.gov.au/legislation/statutes.nsf/copyright.html), [South Australian Legislation](https://www.legislation.sa.gov.au/copyright) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/copyrightanddisclaimer) were also all licensed under a [Creative Commons Attribution 4.0 International Licence](https://creativecommons.org/licenses/by/4.0/) at the time of their inclusion in the Corpus. They require specific wordings to be used for attribution, which are provided [here](LICENCE.md). 
+
+With regard to documents from the [Federal Court of Australia](https://www.fedcourt.gov.au/copyright), at the time of scraping, their licence permitted users to download, display, print and reproduce material in an unaltered form for personal, non-commercial use or use within their organisation. It also permitted judgements and decisions or excerpts thereof to be reproduced or published in an unaltered form (including for commercial use), provided that they are acknowledged to be judgements or decisions of the Court or Tribunal, any commentary, head notes or additional information added is clearly attributed to the publisher or organisation and not the Court or Tribunals, and the source from which the judgement was copied is acknowledged.
+
+The unabridged version of this licence is available [here](LICENCE.md). 
