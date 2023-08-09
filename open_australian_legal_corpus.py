@@ -11,7 +11,6 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
-# TODO: Address all TODOs and remove all explanatory comments
 """Open Australian Legal Corpus: The First and Only Multijurisdictional Open Corpus of Australian Legislative and Judicial Documents"""
 
 import json
@@ -28,7 +27,7 @@ _CITATION = """\
     year = {2023},
     title = {Open Australian Legal Corpus},
     publisher = {Hugging Face},
-    version = {2.0.0},
+    version = {3.0.0},
     doi = {10.57967/hf/0812},
     url = {https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus}
 }
@@ -37,12 +36,11 @@ _CITATION = """\
 _DESCRIPTION = """\
 The Open Australian Legal Corpus is the first and only multijurisdictional open corpus of Australian legislative and judicial documents.
 
-Comprised of 98,712 texts totalling over 40 million lines and 500 million tokens, the Corpus includes almost every in force statute and regulation in the Commonwealth, New South Wales, Queensland, Western Australia, South Australia, Tasmania and Norfolk Island, in addition to thousands of bills and tens of thousands of court and tribunal decisions.
+Comprised of 98,424 texts totalling over 40 million lines and 500 million tokens, the Corpus includes almost every in force statute and regulation in the Commonwealth, New South Wales, Queensland, Western Australia, South Australia, Tasmania and Norfolk Island, in addition to thousands of bills and tens of thousands of court and tribunal decisions.
 
 As the largest free and open dataset of its kind to-date, the Corpus is intended to progress the burgeoning field of legal AI research in Australia by allowing researchers to pretrain and finetune machine learning models for downstream natural language processing tasks applied to the Australian legal domain such as document classification, summarisation, information retrieval and question answering.
 
-To ensure its accessibility to as wide an audience as possible, the Corpus and all of its documents are distributed under permissive licences that allow for both commercial and non-commercial usage.
-"""
+To ensure its accessibility to as wide an audience as possible, the Corpus and all of its documents are distributed under permissive licences that allow for both commercial and non-commercial usage."""
 
 _HOMEPAGE = "https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus"
 
@@ -53,8 +51,7 @@ Documents sourced from the Federal Register of Legislation, NSW Legislation, Que
 
 With regard to documents from the Federal Court of Australia, at the time of scraping, their licence permitted users to download, display, print and reproduce material in an unaltered form for personal, non-commercial use or use within their organisation. It also permitted judgements and decisions or excerpts thereof to be reproduced or published in an unaltered form (including for commercial use), provided that they are acknowledged to be judgements or decisions of the Court or Tribunal, any commentary, head notes or additional information added is clearly attributed to the publisher or organisation and not the Court or Tribunals, and the source from which the judgement was copied is acknowledged.
 
-The unabridged version of this licence is available in LICENCE.md.
-"""
+The complete version of this licence is available in LICENCE.md."""
 
 _URLS = {
     "train": "corpus.jsonl"
@@ -63,7 +60,7 @@ _URLS = {
 class OpenAustralianLegalCorpus(datasets.GeneratorBasedBuilder):
     """Open Australian Legal Corpus: The First and Only Multijurisdictional Open Corpus of Australian Legislative and Judicial Documents"""
 
-    VERSION = datasets.Version("2.0.0")
+    VERSION = datasets.Version("3.0.0")
 
     DEFAULT_CONFIG_NAME = "train"
 
@@ -74,6 +71,7 @@ class OpenAustralianLegalCorpus(datasets.GeneratorBasedBuilder):
                 {
                     'text' : datasets.Value('string'),
                     'type' : datasets.Value('string'),
+                    'jurisdiction' : datasets.Value('string'),
                     'source' : datasets.Value('string'),
                     'citation' : datasets.Value('string'),
                     'url' : datasets.Value('string')
