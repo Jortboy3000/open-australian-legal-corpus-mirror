@@ -44,15 +44,15 @@ dataset_info:
   config_name: train
   splits:
   - name: train
-    num_bytes: 5215246305
+    num_bytes: 5210239612
     num_examples: 98424
-  download_size: 5266573221
-  dataset_size: 5215246305
+  download_size: 5261513500
+  dataset_size: 5210239612
 ---
 <!-- To update the above `dataset_info` section, please run the following command: `datasets-cli test open_australian_legal_corpus.py --save_info --all_configs`. -->
 
 # **Open Australian Legal Corpus ‍⚖️**
-<a href="https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus" alt="Release"><img src="https://img.shields.io/badge/release-v3.0.0-green"></a>
+<a href="https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus" alt="Release"><img src="https://img.shields.io/badge/release-v3.1.0-green"></a>
 
 The Open Australian Legal Corpus is the first and only multijurisdictional open corpus of Australian legislative and judicial documents.
 
@@ -63,7 +63,7 @@ As the largest free and open dataset of its kind to-date, the Corpus is intended
 To ensure its accessibility to as wide an audience as possible, the Corpus and all of its documents are distributed under permissive licences that allow for both commercial and non-commercial usage (see the [Licence 📄](LICENCE.md)).
 
 ## Statistics 📊
-The Corpus is comprised of 98,424 documents, totalling 45,202,714 lines and 553,060,546 tokens.
+The Corpus is comprised of 98,424 documents, totalling 45,149,530 lines and 553,023,599 tokens.
 
 A breakdown of the number of documents by type and source is provided below:
 | Source                          |   Primary Legislation |   Secondary Legislation |   Bill |   Decision |   **Total** |
@@ -101,7 +101,7 @@ The below table shows the types of documents taken from each source and the date
 | Federal Court of Australia | 9 August 2023 | <ul><li>All decisions of the Federal Court of Australia, Industrial Relations Court of Australia, Australian Competition Tribunal, Copyright Tribunal, Defence Force Discipline Appeal Tribunal, Federal Police Disciplinary Tribunal, Trade Practices Tribunal and Supreme Court of Norfolk Island.</li></ul> |
 | NSW Legislation | 9 August 2023 | <ul><li>The most recent versions of all in force public and private acts (primary legislation); and</li> <li>The most recent versions of all in force statutory instruments and environmental planning instruments (secondary legislation).</li></ul> |
 | Queensland Legislation | 9 August 2023 | <ul><li>The most recent versions of all in force acts (primary legislation);</li> <li>The most recent versions of all in force statutory instruments (secondary legislation); and</li> <li>The as introduced versions of all bills.</li></ul> |
-| Western Australian Legislation | 9 August 2023 | <ul><li>The most recent versions of all in force acts (primary legislation); and</li> <li>The most recent versions of all in force subsidiary legislation (secondary legislation).</li></ul> |
+| Western Australian Legislation | 14 September 2023 | <ul><li>The most recent versions of all in force acts (primary legislation); and</li> <li>The most recent versions of all in force subsidiary legislation (secondary legislation).</li></ul> |
 | South Australian Legislation | 3 July 2023 | <ul><li>The most recent versions of all in force acts (primary legislation); and</li> <li>The most recent versions of all in force proclamations, policies and regulations (secondary legislation).</li></ul> |
 | Tasmanian Legislation | 9 August 2023 | <ul><li>The most recent versions of all in force acts (primary legislation); and</li> <li>The most recent versions of all in force statutory rules (secondary legislation).</li></ul> |
 
@@ -115,7 +115,7 @@ If you rely on the Corpus, please cite:
     year = {2023},
     title = {Open Australian Legal Corpus},
     publisher = {Hugging Face},
-    version = {3.0.0},
+    version = {3.1.0},
     doi = {10.57967/hf/0970},
     url = {https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus}
 }
@@ -133,6 +133,13 @@ Finally, the author is eternally grateful for the endless support of his wife an
 ## Changelog 🔄
 All notable changes to the Corpus will be documented here. The format of this changelog is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+### 3.1.0 - 2023-09-14
+### Changed
+- Rescraped the [Western Australian Legislation](https://www.legislation.wa.gov.au/) database on 14 September 2023.
+
+### Fixed
+- Ensured that documents from the [Western Australian Legislation](https://www.legislation.wa.gov.au/) database are decoded correctly.
+
 ### 3.0.0 - 2023-08-09
 #### Added
 - Added the `jurisdiction` field.
@@ -142,10 +149,10 @@ All notable changes to the Corpus will be documented here. The format of this ch
 - Set the citation of NSW legislation to be everything before the first occurance of '(NSW)' in title, with '(NSW)' then being appended to the citation.
 
 #### Fixed
-- Fixed the fact that certain citations had extra whitespace characters.
-- Fixed the fact that '(Cth)' was appended to the citations of Norfolk Island legislation.
-- Fixed the fact that '(NSW)' was appended to the citations of certain documents that already had '(NSW)' in their titles.
-- Fixed the fact that certain decisions were missing citations.
+- Removed extra whitespace characters from citations.
+- '(Cth)' is not longer added to the end of citations of Norfolk Island legislation.
+- '(NSW)' is no longer added to the end of citations that already have '(NSW)' in them.
+- Created citations for a number of decisions that were missing them.
 
 ### 2.0.0 - 2023-07-01
 #### Added

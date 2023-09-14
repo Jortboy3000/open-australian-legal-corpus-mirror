@@ -6,7 +6,7 @@ Documents sourced from the [Federal Register of Legislation](https://www.legisla
 > * Sourced from the Federal Register of Legislation at 9 August 2023. For the latest information on Australian Government law please go to [https://www.legislation.gov.au](https://www.legislation.gov.au).
 > * Sourced from the New South Wales Legislation website at 9 August 2023. For the latest information on New South Wales Government legislation please go to [https://www.legislation.nsw.gov.au](https://www.legislation.nsw.gov.au).
 > * Sourced from the Queensland Legislation website at 9 August 2023. For the latest information on Queensland Government legislation please go to [https://www.legislation.qld.gov.au](https://www.legislation.qld.gov.au).
-> * Sourced from the Western Australian Legislation website at 9 August 2023. For the latest information on Western Australian legislation, visit [www.legislation.wa.gov.au](www.legislation.wa.gov.au).
+> * Sourced from the Western Australian Legislation website at 14 September 2023. For the latest information on Western Australian legislation, visit [www.legislation.wa.gov.au](www.legislation.wa.gov.au).
 > * Sourced from the South Australian Legislation website at 3 July 2023. For the latest information on South Australian Government legislation, please go to [www.legislation.sa.gov.au/](www.legislation.sa.gov.au/).
 > * Sourced from the Tasmanian Legislation website at 9 August 2023. For the latest information on Tasmanian Government  legislation please go to [www.legislation.tas.gov.au](www.legislation.tas.gov.au).
 
