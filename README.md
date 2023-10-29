@@ -67,7 +67,7 @@ To ensure its accessibility to as wide an audience as possible, the Corpus and a
 Those interested in learning more about the Corpus are encouraged to read Umar Butler's accompanying article, [*How I built the largest open database of Australian law*](https://umarbutler.com/how-i-built-the-largest-open-database-of-australian-law/).
 
 ## Statistics 📊
-The Corpus is comprised of 98,424 documents, totalling 45,149,530 lines and 553,023,599 tokens.
+The Corpus is comprised of 109,287 documents, totalling 33,532,301 lines and 623,290,051 tokens.
 
 A breakdown of the number of documents by type and source is provided below:
 | Source                          |   Primary Legislation |   Secondary Legislation |   Bill |   Decision |   **Total** |
