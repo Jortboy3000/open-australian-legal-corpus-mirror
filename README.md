@@ -134,6 +134,15 @@ The author also acknowledges the creators of the many Python libraries relied up
 
 Finally, the author is eternally grateful for the endless support of his wife and her willingness to put up with many a late night spent writing code and quashing bugs.
 
+## Licence 📄
+The Corpus itself is licensed under a [Creative Commons Attribution 4.0 International Licence](https://creativecommons.org/licenses/by/4.0/), which permits use, sharing, adaptation, distribution and reproduction in any medium or format, on the condition that you give appropriate credit to the original author and the source, provide a link to the Creative Commons licence, and indicate if changes were made.
+
+Documents sourced from the [Federal Register of Legislation](https://www.legislation.gov.au/Content/Disclaimer#copyright), [NSW Legislation](https://legislation.nsw.gov.au/copyright), [Queensland Legislation](https://www.legislation.qld.gov.au/copyright), [Western Australian Legislation](https://www.legislation.wa.gov.au/legislation/statutes.nsf/copyright.html), [South Australian Legislation](https://www.legislation.sa.gov.au/copyright) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/copyrightanddisclaimer) databases were also all licensed under a [Creative Commons Attribution 4.0 International Licence](https://creativecommons.org/licenses/by/4.0/) at the time of their inclusion in the Corpus. They require specific wordings to be used for attribution, which are provided [here](LICENCE.md). 
+
+With regard to documents from the [Federal Court of Australia](https://www.fedcourt.gov.au/copyright), at the time of scraping, their licence permitted users to download, display, print and reproduce material in an unaltered form for personal, non-commercial use or use within their organisation. It also permitted judgements and decisions or excerpts thereof to be reproduced or published in an unaltered form (including for commercial use), provided that they are acknowledged to be judgements or decisions of the Court or Tribunal, any commentary, head notes or additional information added is clearly attributed to the publisher or organisation and not the Court or Tribunals, and the source from which the judgement was copied is acknowledged.
+
+The complete version of this licence is available [here](LICENCE.md).
+
 ## Changelog 🔄
 All notable changes to the Corpus will be documented here. This project adheres to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
@@ -190,12 +199,3 @@ All notable changes to the Corpus will be documented here. This project adheres 
 #### Added
 - Added 97,750 texts collected from the [Federal Register of Legislation](https://www.legislation.gov.au/), [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search), [NSW Legislation](https://legislation.nsw.gov.au/), [Queensland Legislation](https://www.legislation.qld.gov.au/), [Western Australian Legislation](https://www.legislation.wa.gov.au/), [South Australian Legislation](https://www.legislation.sa.gov.au/) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/) databases.
 - Created the `text`, `type`, `source` and `url` fields.
-
-## Licence 📄
-The Corpus itself is licensed under a [Creative Commons Attribution 4.0 International Licence](https://creativecommons.org/licenses/by/4.0/), which permits use, sharing, adaptation, distribution and reproduction in any medium or format, on the condition that you give appropriate credit to the original author and the source, provide a link to the Creative Commons licence, and indicate if changes were made.
-
-Documents sourced from the [Federal Register of Legislation](https://www.legislation.gov.au/Content/Disclaimer#copyright), [NSW Legislation](https://legislation.nsw.gov.au/copyright), [Queensland Legislation](https://www.legislation.qld.gov.au/copyright), [Western Australian Legislation](https://www.legislation.wa.gov.au/legislation/statutes.nsf/copyright.html), [South Australian Legislation](https://www.legislation.sa.gov.au/copyright) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/copyrightanddisclaimer) databases were also all licensed under a [Creative Commons Attribution 4.0 International Licence](https://creativecommons.org/licenses/by/4.0/) at the time of their inclusion in the Corpus. They require specific wordings to be used for attribution, which are provided [here](LICENCE.md). 
-
-With regard to documents from the [Federal Court of Australia](https://www.fedcourt.gov.au/copyright), at the time of scraping, their licence permitted users to download, display, print and reproduce material in an unaltered form for personal, non-commercial use or use within their organisation. It also permitted judgements and decisions or excerpts thereof to be reproduced or published in an unaltered form (including for commercial use), provided that they are acknowledged to be judgements or decisions of the Court or Tribunal, any commentary, head notes or additional information added is clearly attributed to the publisher or organisation and not the Court or Tribunals, and the source from which the judgement was copied is acknowledged.
-
-The complete version of this licence is available [here](LICENCE.md).
