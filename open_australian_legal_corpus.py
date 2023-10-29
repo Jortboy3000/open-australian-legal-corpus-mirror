@@ -27,8 +27,7 @@ _CITATION = """\
     year = {2023},
     title = {Open Australian Legal Corpus},
     publisher = {Hugging Face},
-    version = {3.1.0},
-    doi = {10.57967/hf/1111},
+    version = {4.0.0},
     url = {https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus}
 }
 """
@@ -36,11 +35,13 @@ _CITATION = """\
 _DESCRIPTION = """\
 The Open Australian Legal Corpus is the first and only multijurisdictional open corpus of Australian legislative and judicial documents.
 
-Comprised of 98,424 texts totalling over 40 million lines and 500 million tokens, the Corpus includes almost every in force statute and regulation in the Commonwealth, New South Wales, Queensland, Western Australia, South Australia, Tasmania and Norfolk Island, in addition to thousands of bills and tens of thousands of court and tribunal decisions.
+Comprised of 109,287 texts totalling over 30 million lines and 600 million tokens, the Corpus includes almost every in force statute and regulation in the Commonwealth, New South Wales, Queensland, Western Australia, South Australia, Tasmania and Norfolk Island, in addition to thousands of bills and tens of thousands of court and tribunal decisions.
 
 As the largest free and open dataset of its kind to-date, the Corpus is intended to progress the burgeoning field of legal AI research in Australia by allowing researchers to pretrain and finetune machine learning models for downstream natural language processing tasks applied to the Australian legal domain such as document classification, summarisation, information retrieval and question answering.
 
-To ensure its accessibility to as wide an audience as possible, the Corpus and all of its documents are distributed under permissive licences that allow for both commercial and non-commercial usage."""
+To ensure its accessibility to as wide an audience as possible, the Corpus and all of its documents are distributed under permissive licences that allow for both non-commercial and commercial usage (see the [Licence 📄](LICENCE.md)).
+
+Those interested in learning more about the Corpus are encouraged to read Umar Butler's accompanying article, [*How I built the largest open database of Australian law*](https://umarbutler.com/how-i-built-the-largest-open-database-of-australian-law/)."""
 
 _HOMEPAGE = "https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus"
 
@@ -60,7 +61,7 @@ _URLS = {
 class OpenAustralianLegalCorpus(datasets.GeneratorBasedBuilder):
     """Open Australian Legal Corpus: The First and Only Multijurisdictional Open Corpus of Australian Legislative and Judicial Documents"""
 
-    VERSION = datasets.Version("3.1.0")
+    VERSION = datasets.Version("4.0.0")
 
     DEFAULT_CONFIG_NAME = "train"
 
@@ -69,12 +70,13 @@ class OpenAustralianLegalCorpus(datasets.GeneratorBasedBuilder):
             description=_DESCRIPTION,
             features=datasets.Features(
                 {
-                    'text' : datasets.Value('string'),
+                    'version_id' : datasets.Value('string'),
                     'type' : datasets.Value('string'),
                     'jurisdiction' : datasets.Value('string'),
                     'source' : datasets.Value('string'),
                     'citation' : datasets.Value('string'),
-                    'url' : datasets.Value('string')
+                    'url' : datasets.Value('string'),
+                    'text' : datasets.Value('string'),
                 }
             ),
             homepage=_HOMEPAGE,
