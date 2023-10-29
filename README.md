@@ -27,6 +27,7 @@ license_details: https://huggingface.co/datasets/umarbutler/open-australian-lega
 tags:
 - legal
 language_details: en-AU, en-GB
+viewer: false
 dataset_info:
   config_name: train
   features:
