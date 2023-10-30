@@ -55,7 +55,7 @@ dataset_info:
 <!-- To update the above `dataset_info` section, please run the following command: `datasets-cli test open_australian_legal_corpus.py --save_info --all_configs`. -->
 
 # **Open Australian Legal Corpus ‍⚖️**
-<a href="https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus" alt="Release"><img src="https://img.shields.io/badge/release-v4.0.0-green"></a>
+<a href="https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus" alt="Release"><img src="https://img.shields.io/badge/release-v4.0.1-green"></a>
 
 The Open Australian Legal Corpus is the first and only multijurisdictional open corpus of Australian legislative and judicial documents.
 
@@ -120,7 +120,7 @@ If you've relied on the Corpus for your work, please cite:
     year = {2023},
     title = {Open Australian Legal Corpus},
     publisher = {Hugging Face},
-    version = {4.0.0},
+    version = {4.0.1},
     url = {https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus}
 }
 ```
@@ -145,6 +145,10 @@ The complete version of this licence is available [here](LICENCE.md).
 
 ## Changelog 🔄
 All notable changes to the Corpus will be documented here. This project adheres to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+### 4.0.1 - 2023-10-30
+#### Fixed
+- Fixed document citations ending prematurely.
 
 ### 4.0.0 - 2023-10-29
 #### Added

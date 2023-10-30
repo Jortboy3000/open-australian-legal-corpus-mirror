@@ -27,7 +27,7 @@ _CITATION = """\
     year = {2023},
     title = {Open Australian Legal Corpus},
     publisher = {Hugging Face},
-    version = {4.0.0},
+    version = {4.0.1},
     url = {https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus}
 }
 """
@@ -61,7 +61,7 @@ _URLS = {
 class OpenAustralianLegalCorpus(datasets.GeneratorBasedBuilder):
     """Open Australian Legal Corpus: The First and Only Multijurisdictional Open Corpus of Australian Legislative and Judicial Documents"""
 
-    VERSION = datasets.Version("4.0.0")
+    VERSION = datasets.Version("4.0.1")
 
     DEFAULT_CONFIG_NAME = "train"
 
