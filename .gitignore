@@ -1,5 +1,6 @@
 *
+!corpus.jsonl
+!open_australian_legal_corpus.py
 !README.md
 !LICENCE.md
-!open_australian_legal_corpus.py
-!corpus.jsonl
+!CHANGELOG.md
