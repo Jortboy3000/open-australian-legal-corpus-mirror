@@ -5,12 +5,13 @@ language_creators:
 - found
 language:
 - en
-license: cc-by-4.0
+license: other
 size_categories:
 - 100K<n<1M
 source_datasets:
 - Federal Register of Legislation
 - Federal Court of Australia
+- High Court of Australia
 - NSW Caselaw
 - NSW Legislation
 - Queensland Legislation
@@ -48,64 +49,66 @@ dataset_info:
     dtype: string
   splits:
   - name: train
-    num_bytes: 18806163830
-    num_examples: 219953
-  download_size: 18879420278
-  dataset_size: 18806163830
+    num_bytes: 19275851785
+    num_examples: 228612
+  download_size: 19354860844
+  dataset_size: 19275851785
 ---
 <!-- To update the above `dataset_info` section, please run the following command: `datasets-cli test open_australian_legal_corpus.py --save_info --all_configs`. -->
 
 # **Open Australian Legal Corpus ‍⚖️**
-<a href="https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus" alt="Release"><img src="https://img.shields.io/badge/release-v4.1.0-green"></a>
+<a href="https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus" alt="Release"><img src="https://img.shields.io/badge/release-v4.2.0-green"></a>
 
 The Open Australian Legal Corpus is the first and only multijurisdictional open corpus of Australian legislative and judicial documents.
 
-Comprised of 219,953 texts totalling over 55 million lines and 1.3 billion tokens, the Corpus includes every in force statute and regulation in the Commonwealth, New South Wales, Queensland, Western Australia, South Australia, Tasmania and Norfolk Island, in addition to thousands of bills and hundreds of thousands of court and tribunal decisions.
+Comprised of 228,612 texts totalling over 60 million lines and 1.4 billion tokens, the Corpus includes every in force statute and regulation in the Commonwealth, New South Wales, Queensland, Western Australia, South Australia, Tasmania and Norfolk Island, in addition to thousands of bills and hundreds of thousands of court and tribunal decisions.
 
-As the largest free and open dataset of its kind to date, the Corpus is intended to progress the burgeoning field of legal AI research in Australia by allowing researchers to pretrain and finetune machine learning models for downstream natural language processing tasks applied to the Australian legal domain such as document classification, summarisation, information retrieval and question answering.
+As the largest free and open database of its kind to date, the Corpus is intended to progress the burgeoning field of legal AI research in Australia by allowing researchers to pretrain and finetune machine learning models for downstream natural language processing tasks applied to the Australian legal domain such as document classification, summarisation, information retrieval and question answering.
 
-To ensure its accessibility to as wide an audience as possible, the Corpus and all its documents are distributed under permissive licences that allow for both non-commercial and commercial usage (see the [Licence 📄](LICENCE.md)).
+To ensure its accessibility to as wide an audience as possible, the Corpus and all its documents are distributed under open source licences that, in most cases, allow for both non-commercial and commercial usage (see the [Licence 📄](https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/blob/main/LICENCE.md)).
 
 Those interested in learning more about the Corpus are encouraged to read Umar Butler's accompanying article, [*How I built the largest open database of Australian law*](https://umarbutler.com/how-i-built-the-largest-open-database-of-australian-law/).
 
 ## Statistics 📊
-The Corpus is comprised of 219,953 documents, totalling 56,299,882 lines and 1,343,904,041 tokens.
+The Corpus is comprised of 228,612 documents, totalling 60,446,124 lines and 1,423,441,232 tokens.
 
 A breakdown of the number of documents by type and source is provided below:
 | Source                          |   Primary Legislation |   Secondary Legislation |   Bills |   Decisions |   **Total** |
 |:--------------------------------|----------------------:|------------------------:|--------:|------------:|--------:|
 | Federal Register of Legislation |                  3,468 |                   25,743 |    7,900 |           0 |**37,111**|
 | Federal Court of Australia      |                     0 |                       0 |       0 |       61,455 |**61,455**|
+| High Court of Australia         |                     0 |                       0 |       0 |        8,659 |**8,659**|
 | NSW Caselaw                     |                     0 |                       0 |       0 |      110,666 |**110,666**|
 | NSW Legislation                 |                  1,429 |                     799 |       0 |           0 |**2,228**|
 | Queensland Legislation          |                   564 |                     427 |    2,234 |           0 |**3,225**|
 | Western Australian Legislation  |                   813 |                     757 |       0 |           0 |**1,570**|
 | South Australian Legislation    |                   555 |                     471 |     138 |           0 |**1,164**|
 | Tasmanian Legislation           |                   861 |                    1,673 |       0 |           0 |**2,534**|
-| **Total**                           |**7,690**|**29,870**|**10,272**|**172,121**|**219,953**|
+| **Total**                           |**7,690**|**29,870**|**10,272**|**180,780**|**228,612**|
 
 ## Structure 🗂️
-The Corpus is stored in [corpus.jsonl](corpus.jsonl), a json lines file where each line represents a document consisting of six keys:
+The Corpus is stored in [corpus.jsonl](https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/blob/main/corpus.jsonl), a json lines file where each line represents a document consisting of six keys:
 | Key | Description |
 | --- | --- |
 | version_id | A unique identifier for the current version of the document. |
 | type | The type of the document. Possible values are `primary_legislation`, `secondary_legislation`, `bill` and `decision`. |
 | jurisdiction | The jurisdiction of the document. Possible values are `commonwealth`, `new_south_wales`, `queensland`, `western_australia`, `south_australia`, `tasmania` and `norfolk_island`. |
-| source | The source of the document. Possible values are `federal_register_of_legislation`, `federal_court_of_australia`, `nsw_caselaw`, `nsw_legislation`, `queensland_legislation`, `western_australian_legislation`, `south_australian_legislation` and `tasmanian_legislation`. |
+| source | The source of the document. Possible values are `federal_register_of_legislation`, `federal_court_of_australia`, `high_court_of_australia`, `nsw_caselaw`, `nsw_legislation`, `queensland_legislation`, `western_australian_legislation`, `south_australian_legislation` and `tasmanian_legislation`. |
 | citation | The title of the document with, in the case of legislation and bills, an abbreviated form of the document's jurisdiction enclosed in parentheses appended. |
 | url | A hyperlink to the document. |
 | text | The UTF-8 encoded text of the document. |
 
 ## Collection 📥
-Documents were sourced from the [Federal Register of Legislation](https://www.legislation.gov.au/), [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search), [NSW Caselaw](https://www.caselaw.nsw.gov.au/), [NSW Legislation](https://legislation.nsw.gov.au/), [Queensland Legislation](https://www.legislation.qld.gov.au/), [Western Australian Legislation](https://www.legislation.wa.gov.au/), [South Australian Legislation](https://www.legislation.sa.gov.au/) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/) databases.
+Documents were sourced from the [Federal Register of Legislation](https://www.legislation.gov.au/), [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search), [High Court of Australia](https://eresources.hcourt.gov.au/), [NSW Caselaw](https://www.caselaw.nsw.gov.au/), [NSW Legislation](https://legislation.nsw.gov.au/), [Queensland Legislation](https://www.legislation.qld.gov.au/), [Western Australian Legislation](https://www.legislation.wa.gov.au/), [South Australian Legislation](https://www.legislation.sa.gov.au/) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/) databases.
 
-[`Inscriptis`](https://github.com/weblyzard/inscriptis) was used to extract the text of documents stored as HTML, [`pdfplumber`](https://github.com/jsvine/pdfplumber) for PDFs, [`striprtf`](https://github.com/joshy/striprtf) for RTFs and finally [`mammoth`](https://github.com/mwilliamson/python-mammoth) was used to convert DOCXs to HTML before also extracting their text with `Inscriptis`.
+[`Inscriptis`](https://github.com/weblyzard/inscriptis) was used to extract the text of documents stored as HTML, [`pdfplumber`](https://github.com/jsvine/pdfplumber) for PDFs, [`striprtf`](https://github.com/joshy/striprtf) for RTFs and finally [`mammoth`](https://github.com/mwilliamson/python-mammoth) was used to convert DOCs and DOCXs to HTML before also extracting their text with `Inscriptis`.
 
 The below table provides the date each source was last updated and the types of documents collected:
 | Source | Date | Documents |
 | --- | --- | --- |
 | [Federal Register of Legislation](https://www.legislation.gov.au/) | 29 October 2023 | <ul><li>The most recent versions of all in force acts and the Constitution (primary legislation);</li> <li>The most recent versions of all in force legislative instruments, notifiable instruments, administrative arrangements orders and prerogative instruments (secondary legislation); and</li> <li>The as made versions of all bills.</li></ul> |
 | [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search) | 29 October 2023 | <ul><li>All decisions of the Federal Court of Australia, Industrial Relations Court of Australia, Australian Competition Tribunal, Copyright Tribunal, Defence Force Discipline Appeal Tribunal, Federal Police Disciplinary Tribunal, Trade Practices Tribunal and Supreme Court of Norfolk Island.</li></ul> |
+| [High Court of Australia](https://eresources.hcourt.gov.au/) | 9 November 2023 | <ul><li>All decisions of the High Court of Australia.</li></ul> |
 | [NSW Caselaw](https://www.caselaw.nsw.gov.au/) | 2 November 2023 | <ul><li>All decisions of the NSW Children's Court, Compensation Court, Court of Appeal, Court of Criminal Appeal, District Court, Drug Court, Industrial Relations Commission, Land and Environment Court, Local Court, Supreme Court, Administrative Decisions Tribunal, Civil and Administrative Tribunal, Dust Diseases Tribunal, Equal Opportunity Tribunal, Fair Trading Tribunal, Legal Services Tribunal, Medical Tribunal and Transport Appeals Boards.</li></ul> |
 | [NSW Legislation](https://legislation.nsw.gov.au/) | 29 October 2023 | <ul><li>The most recent versions of all in force public and private acts (primary legislation); and</li> <li>The most recent versions of all in force statutory instruments and environmental planning instruments (secondary legislation).</li></ul> |
 | [Queensland Legislation](https://www.legislation.qld.gov.au/) | 29 October 2023 | <ul><li>The most recent versions of all in force acts (primary legislation);</li> <li>The most recent versions of all in force statutory instruments (secondary legislation); and</li> <li>The as introduced versions of all bills.</li></ul> |
@@ -118,14 +121,14 @@ The code used to create and update the Corpus can be found [here](https://github
 Those interested in learning more about how the Corpus was built are encouraged to read Umar Butler's accompanying article, [*How I built the largest open database of Australian law*](https://umarbutler.com/how-i-built-the-largest-open-database-of-australian-law/).
 
 ## Changelog 🔄
-All notable changes to the Corpus are documented in its [Changelog 🔄](CHANGELOG.md).
+All notable changes to the Corpus are documented in its [Changelog 🔄](https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/blob/main/CHANGELOG.md).
 
 This project adheres to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## Licence 📄
 As a work constituting a collection of documents that have been cleaned, structured, annotated and otherwise processed, the Corpus itself is licensed under the [Creative Commons Attribution 4.0 International Licence](https://creativecommons.org/licenses/by/4.0/), which permits use, sharing, adaptation, distribution and reproduction in any medium or format, on the condition that you give appropriate credit to the original author and the source, provide a link to the Creative Commons licence, and indicate if changes were made.
 
-Documents contained within the Corpus are distributed under relatively equally permissive licences that allow for both non-commerical and commerical use and are available in the complete version of the Corpus' licence [here](LICENCE.md).
+Documents contained within the Corpus are distributed under relatively equally permissive licences that, in most cases, allow for both non-commercial and commercial usage and are available in the complete version of this licence [here](https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/blob/main/LICENCE.md).
 
 ## Citation 🔖
 If you've relied on the Corpus for your work, please cite:
@@ -135,7 +138,7 @@ If you've relied on the Corpus for your work, please cite:
     year = {2023},
     title = {Open Australian Legal Corpus},
     publisher = {Hugging Face},
-    version = {4.1.0},
+    version = {4.2.0},
     url = {https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus}
 }
 ```
@@ -143,7 +146,7 @@ If you've relied on the Corpus for your work, please cite:
 ## Acknowledgements 🙏
 In the spirit of reconciliation, the author acknowledges the Traditional Custodians of Country throughout Australia and their connections to land, sea and community. He pays his respect to their Elders past and present and extends that respect to all Aboriginal and Torres Strait Islander peoples today.
 
-The author thanks the [Federal Register of Legislation](https://www.legislation.gov.au/), [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search), [NSW Caselaw](https://www.caselaw.nsw.gov.au/), [NSW Legislation](https://legislation.nsw.gov.au/), [Queensland Legislation](https://www.legislation.qld.gov.au/), [Western Australian Legislation](https://www.legislation.wa.gov.au/), [South Australian Legislation](https://www.legislation.sa.gov.au/) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/) for all granting him permission to scrape their data.
+The author thanks the [Federal Register of Legislation](https://www.legislation.gov.au/), [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search), [High Court of Australia](https://eresources.hcourt.gov.au/), [NSW Caselaw](https://www.caselaw.nsw.gov.au/), [NSW Legislation](https://legislation.nsw.gov.au/), [Queensland Legislation](https://www.legislation.qld.gov.au/), [Western Australian Legislation](https://www.legislation.wa.gov.au/), [South Australian Legislation](https://www.legislation.sa.gov.au/) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/) for all granting him permission to scrape their data.
 
 The author also acknowledges the creators of the many Python libraries relied upon in the creation of the Corpus, as well as the makers of the [Pile of Law](https://huggingface.co/datasets/pile-of-law/pile-of-law), which served as a great source of inspiration for this project.
 
