@@ -13,13 +13,14 @@
 # limitations under the License.
 """Open Australian Legal Corpus: the first and only multijurisdictional open corpus of Australian legislative and judicial documents"""
 
-import json
 import datasets
-
-try:
-    import orjson as json
-except ImportError:
-    import json
+for module in ('orjson', 'ujson', 'json'):
+    try:
+        json = __import__(module)
+        
+        break
+    except ImportError:
+        pass
 
 _CITATION = """\
 @misc{butler-2023-open-australian-legal-corpus,
@@ -46,13 +47,9 @@ Those interested in learning more about the Corpus are encouraged to read Umar B
 _HOMEPAGE = "https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus"
 
 _LICENSE = """\
-The Corpus itself is licensed under a Creative Commons Attribution 4.0 International Licence, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, on the condition that you give appropriate credit to the original author and the source, provide a link to the Creative Commons licence, and indicate if changes were made.
+As a work constituting a collection of documents that have been cleaned, structured, annotated and otherwise processed, the Corpus itself is licensed under the Creative Commons Attribution 4.0 International Licence, which permits use, sharing, adaptation, distribution and reproduction in any medium or format, on the condition that you give appropriate credit to the original author and the source, provide a link to the Creative Commons licence, and indicate if changes were made.
 
-Documents sourced from the Federal Register of Legislation, NSW Legislation, Queensland Legislation, Western Australian Legislation, South Australian Legislation and Tasmanian Legislation were also all licensed under a Creative Commons Attribution 4.0 International Licence at the time of their inclusion in the Corpus. They require specific wordings to be used for attribution, which are provided here.
-
-With regard to documents from the Federal Court of Australia, at the time of scraping, their licence permitted users to download, display, print and reproduce material in an unaltered form for personal, non-commercial use or use within their organisation. It also permitted judgements and decisions or excerpts thereof to be reproduced or published in an unaltered form (including for commercial use), provided that they are acknowledged to be judgements or decisions of the Court or Tribunal, any commentary, head notes or additional information added is clearly attributed to the publisher or organisation and not the Court or Tribunals, and the source from which the judgement was copied is acknowledged.
-
-The complete version of this licence is available in LICENCE.md."""
+Documents contained within the Corpus are distributed under relatively equally permissive licences that, in most cases, allow for both non-commercial and commercial usage and are available in the complete version of this licence at https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/blob/main/LICENCE.md."""
 
 _URLS = {
     "train": "corpus.jsonl"
