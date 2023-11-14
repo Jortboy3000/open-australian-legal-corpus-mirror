@@ -6,6 +6,8 @@ language_creators:
 language:
 - en
 license: other
+license_name: open-australian-legal-corpus
+license_link: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/blob/main/LICENCE.md
 size_categories:
 - 100K<n<1M
 source_datasets:
