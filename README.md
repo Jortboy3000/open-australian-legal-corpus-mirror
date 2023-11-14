@@ -27,7 +27,6 @@ task_ids:
 - language-modeling
 - masked-language-modeling
 pretty_name: Open Australian Legal Corpus
-license_details: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/blob/main/LICENCE.md
 tags:
 - legal
 language_details: en-AU, en-GB
