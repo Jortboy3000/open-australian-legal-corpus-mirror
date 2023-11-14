@@ -34,7 +34,7 @@ task_ids:
 - language-modeling
 - masked-language-modeling
 - document-retrieval
-viewer: false
+viewer: true
 dataset_info:
   config_name: train
   features:
