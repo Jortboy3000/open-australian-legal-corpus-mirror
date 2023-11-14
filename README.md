@@ -74,6 +74,16 @@ To ensure its accessibility to as wide an audience as possible, the Corpus and a
 
 Those interested in learning more about the Corpus are encouraged to read Umar Butler's accompanying article, [*How I built the largest open database of Australian law*](https://umarbutler.com/how-i-built-the-largest-open-database-of-australian-law/).
 
+## Usage 👩‍💻
+The below code snippet illustrates how the Corpus may be streamed or loaded with the [Hugging Face Datasets](https://huggingface.co/docs/datasets/index) Python library:
+```python
+from datasets import load_dataset
+
+corpus = load_dataset('umarbutler/open_australian_legal_corpus', split='train', streaming=True) # Set `streaming` to `False` if you wish to load the entire corpus into memory.
+```
+
+To speed up the loading of the Corpus, you may wish to install [`orjson`](https://github.com/ijl/orjson).
+
 ## Statistics 📊
 The Corpus is comprised of 228,612 documents, totalling 60,446,124 lines and 1,423,441,232 tokens.
 
