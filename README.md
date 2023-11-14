@@ -1,13 +1,19 @@
 ---
-annotations_creators:
-- no-annotation
-language_creators:
-- found
 language:
 - en
 license: other
 license_name: open-australian-legal-corpus
 license_link: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/blob/main/LICENCE.md
+tags:
+- law
+- legal
+- australia
+annotations_creators:
+- no-annotation
+language_creators:
+- found
+language_details: en-AU, en-GB
+pretty_name: Open Australian Legal Corpus
 size_categories:
 - 100K<n<1M
 source_datasets:
@@ -26,10 +32,6 @@ task_categories:
 task_ids:
 - language-modeling
 - masked-language-modeling
-pretty_name: Open Australian Legal Corpus
-tags:
-- legal
-language_details: en-AU, en-GB
 viewer: false
 dataset_info:
   config_name: train
