@@ -62,7 +62,7 @@ dataset_info:
 <!-- To update the above `dataset_info` section, please run the following command: `datasets-cli test open_australian_legal_corpus.py --save_info --all_configs`. -->
 
 # **Open Australian Legal Corpus ‍⚖️**
-<a href="https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus" alt="Open Australian Legal Corpus"><img src="https://img.shields.io/badge/corpus-v4.2.0-green"></a> <a href="https://github.com/umarbutler/open-australian-legal-corpus-creator" alt="Open Australian Legal Corpus Creator"><img src="https://img.shields.io/badge/creator-v1.0.0-green"></a>
+<a href="https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus" alt="Open Australian Legal Corpus"><img src="https://img.shields.io/badge/corpus-v4.2.0-green"></a>
 
 The Open Australian Legal Corpus is the first and only multijurisdictional open corpus of Australian legislative and judicial documents.
 
