@@ -29,9 +29,11 @@ source_datasets:
 task_categories:
 - text-generation
 - fill-mask
+- text-retrieval
 task_ids:
 - language-modeling
 - masked-language-modeling
+- document-retrieval
 viewer: false
 dataset_info:
   config_name: train
