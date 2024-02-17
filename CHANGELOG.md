@@ -1,6 +1,13 @@
 ## Changelog 🔄
 All notable changes to the Corpus will be documented here. This project adheres to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+### 4.2.1 - 2024-02-17
+#### Changed
+- Recollected the Corpus on 10 February 2024.
+
+#### Removed
+- Removed Commonwealth bills as they are not longer available from the [Federal Register of Legislation](https://www.legislation.gov.au/).
+
 ### 4.2.0 - 2023-11-09
 #### Added
 - Added decisions from the [High Court of Australia](https://eresources.hcourt.gov.au/).
