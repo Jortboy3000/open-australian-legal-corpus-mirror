@@ -29,7 +29,7 @@ _CITATION = """\
     title = {Open Australian Legal Corpus},
     publisher = {Hugging Face},
     version = {4.2.1},
-    doi = {10.57967/hf/1306},
+    doi = {10.57967/hf/1771},
     url = {https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus}
 }
 """
