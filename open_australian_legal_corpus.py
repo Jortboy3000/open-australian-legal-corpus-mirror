@@ -1,4 +1,4 @@
-# Copyright 2023 Umar Butler.
+# Copyright 2024 Umar Butler.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -23,12 +23,12 @@ for module in ('orjson', 'ujson', 'json'):
         pass
 
 _CITATION = """\
-@misc{butler-2023-open-australian-legal-corpus,
+@misc{butler-2024-open-australian-legal-corpus,
     author = {Butler, Umar},
-    year = {2023},
+    year = {2024},
     title = {Open Australian Legal Corpus},
     publisher = {Hugging Face},
-    version = {4.2.0},
+    version = {4.2.1},
     doi = {10.57967/hf/1306},
     url = {https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus}
 }
@@ -37,13 +37,13 @@ _CITATION = """\
 _DESCRIPTION = """\
 The Open Australian Legal Corpus is the first and only multijurisdictional open corpus of Australian legislative and judicial documents.
 
-Comprised of 228,612 texts totalling over 60 million lines and 1.4 billion tokens, the Corpus includes every in force statute and regulation in the Commonwealth, New South Wales, Queensland, Western Australia, South Australia, Tasmania and Norfolk Island, in addition to thousands of bills and hundreds of thousands of court and tribunal decisions.
+Comprised of 202,260 texts totalling over 50 million lines and 1.2 billion tokens, the Corpus includes every in force statute and regulation in the Commonwealth, New South Wales, Queensland, Western Australia, South Australia, Tasmania and Norfolk Island, in addition to thousands of bills and hundreds of thousands of court and tribunal decisions.
 
 As the largest free and open database of its kind to date, the Corpus is intended to progress the burgeoning field of legal AI research in Australia by allowing researchers to pretrain and finetune machine learning models for downstream natural language processing tasks applied to the Australian legal domain such as document classification, summarisation, information retrieval and question answering.
 
-To ensure its accessibility to as wide an audience as possible, the Corpus and all its documents are distributed under open source licences that, in most cases, allow for both non-commerical and commerical usage.
+To ensure its accessibility to as wide an audience as possible, the Corpus and all its documents are distributed under open source licences that, in most cases, allow for both non-commercial and commercial usage (see the [Licence 📄](https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/blob/main/LICENCE.md)).
 
-Those interested in learning more about the Corpus are encouraged to read Umar Butler's accompanying article, 'How I built the largest open database of Australian law' (available at https://umarbutler.com/how-i-built-the-largest-open-database-of-australian-law/)."""
+Those interested in learning more about the Corpus are encouraged to read Umar Butler's accompanying article, [*How I built the largest open database of Australian law*](https://umarbutler.com/how-i-built-the-largest-open-database-of-australian-law/)."""
 
 _HOMEPAGE = "https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus"
 
@@ -59,7 +59,7 @@ _URLS = {
 class OpenAustralianLegalCorpus(datasets.GeneratorBasedBuilder):
     """Open Australian Legal Corpus: the first and only multijurisdictional open corpus of Australian legislative and judicial documents"""
 
-    VERSION = datasets.Version("4.2.0")
+    VERSION = datasets.Version("4.2.1")
 
     DEFAULT_CONFIG_NAME = "train"
 
