@@ -36,7 +36,7 @@ tags:
 language_details: en-AU, en-GB
 viewer: true
 dataset_info:
-  config_name: train
+- config_name: default
   features:
   - name: version_id
     dtype: string

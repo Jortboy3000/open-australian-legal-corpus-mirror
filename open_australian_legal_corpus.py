@@ -61,7 +61,7 @@ class OpenAustralianLegalCorpus(datasets.GeneratorBasedBuilder):
 
     VERSION = datasets.Version("4.2.1")
 
-    DEFAULT_CONFIG_NAME = "train"
+    DEFAULT_CONFIG_NAME = "default"
 
     def _info(self):
         return datasets.DatasetInfo(
