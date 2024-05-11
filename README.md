@@ -102,8 +102,8 @@ A breakdown of the number of documents by type and source is provided below:
 | **Total**                           |**8,091**|**23,720**|**2,401**|**168,048**|**202,260**|
 
 ## Structure 🗂️
-The Corpus is stored in [corpus.jsonl](https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/blob/main/corpus.jsonl), a json lines file where each line represents a document consisting of six keys:
-| Key | Description |
+The Corpus is stored in [corpus.jsonl](https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/blob/main/corpus.jsonl), a json lines file where each line represents a document consisting of six fields, all of which are required and are string-valued:
+| Field | Description |
 | --- | --- |
 | version_id | A unique identifier for the latest known version of the document. |
 | type | The type of the document. Possible values are `primary_legislation`, `secondary_legislation`, `bill` and `decision`. |
