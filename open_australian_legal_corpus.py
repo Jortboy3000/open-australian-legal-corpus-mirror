@@ -11,16 +11,13 @@
 # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
 # See the License for the specific language governing permissions and
 # limitations under the License.
-"""Open Australian Legal Corpus: the first and only multijurisdictional open corpus of Australian legislative and judicial documents"""
+"""Open Australian Legal Corpus: the first and only multijurisdictional open corpus of Australian legislative and judicial documents."""
+
+from typing import Any
 
 import datasets
-for module in ('orjson', 'ujson', 'json'):
-    try:
-        json = __import__(module)
-        
-        break
-    except ImportError:
-        pass
+
+_VERSION = '5.0.0'
 
 _CITATION = """\
 @misc{butler-2024-open-australian-legal-corpus,
@@ -28,7 +25,7 @@ _CITATION = """\
     year = {2024},
     title = {Open Australian Legal Corpus},
     publisher = {Hugging Face},
-    version = {4.2.1},
+    version = {5.0.0},
     doi = {10.57967/hf/1771},
     url = {https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus}
 }
@@ -37,7 +34,7 @@ _CITATION = """\
 _DESCRIPTION = """\
 The Open Australian Legal Corpus is the first and only multijurisdictional open corpus of Australian legislative and judicial documents.
 
-Comprised of 202,260 texts totalling over 50 million lines and 1.2 billion tokens, the Corpus includes every in force statute and regulation in the Commonwealth, New South Wales, Queensland, Western Australia, South Australia, Tasmania and Norfolk Island, in addition to thousands of bills and hundreds of thousands of court and tribunal decisions.
+Comprised of 220,621 texts totalling over 50 million lines and 1.4 billion tokens, the Corpus includes every in force statute and regulation in the Commonwealth, New South Wales, Queensland, Western Australia, South Australia, Tasmania and Norfolk Island, in addition to thousands of bills and hundreds of thousands of court and tribunal decisions.
 
 As the largest free and open database of its kind to date, the Corpus is intended to progress the burgeoning field of legal AI research in Australia by allowing researchers to pretrain and finetune machine learning models for downstream natural language processing tasks applied to the Australian legal domain such as document classification, summarisation, information retrieval and question answering.
 
@@ -56,27 +53,68 @@ _URLS = {
     "train": "corpus.jsonl"
 }
 
+_FIELDS = {
+    'version_id' : datasets.Value('string'),
+    'type' : datasets.Value('string'),
+    'jurisdiction' : datasets.Value('string'),
+    'source' : datasets.Value('string'),
+    'citation' : datasets.Value('string'),
+    'url' : datasets.Value('string'),
+    'when_scraped': datasets.Value('string'),
+    'text' : datasets.Value('string'),
+}
+
+# Create our document decoder using `msgspec` if possible, otherwise fallback to `orjson`, `ujson` or `json`, in that order.
+try:
+    import msgspec
+    
+    class _Document(msgspec.Struct, frozen = True, array_like = True):
+        """A document."""
+        
+        version_id: str
+        type: str
+        jurisdiction: str
+        source: str
+        citation: str
+        url: str
+        when_scraped: str
+        text: str
+    
+    _json_to_doc = msgspec.json.Decoder(_Document).decode
+    
+    def _decoder(doc: str | bytes) -> dict[str, Any]:
+        doc: _Document = _json_to_doc(doc)
+        
+        return {field: getattr(doc, field) for field in _FIELDS}
+    
+except ImportError:
+    # Fallback to the fastest json deserialiser available.
+    for module in ('orjson', 'ujson', 'json'):
+        try:
+            json = __import__(module)
+            
+            break
+        except ImportError:
+            pass
+    
+    _json_to_list = json.loads
+    
+    def _decoder(doc: str | bytes) -> dict[str, Any]:
+        doc: list = _json_to_list(doc)
+        
+        return {field: value for field, value in zip(_FIELDS, doc)}
+
 class OpenAustralianLegalCorpus(datasets.GeneratorBasedBuilder):
     """Open Australian Legal Corpus: the first and only multijurisdictional open corpus of Australian legislative and judicial documents"""
 
-    VERSION = datasets.Version("4.2.1")
+    VERSION = _VERSION
 
     DEFAULT_CONFIG_NAME = "default"
 
     def _info(self):
         return datasets.DatasetInfo(
             description=_DESCRIPTION,
-            features=datasets.Features(
-                {
-                    'version_id' : datasets.Value('string'),
-                    'type' : datasets.Value('string'),
-                    'jurisdiction' : datasets.Value('string'),
-                    'source' : datasets.Value('string'),
-                    'citation' : datasets.Value('string'),
-                    'url' : datasets.Value('string'),
-                    'text' : datasets.Value('string'),
-                }
-            ),
+            features=datasets.Features(_FIELDS),
             homepage=_HOMEPAGE,
             license=_LICENSE,
             citation=_CITATION,
@@ -88,8 +126,6 @@ class OpenAustralianLegalCorpus(datasets.GeneratorBasedBuilder):
         return [datasets.SplitGenerator(name=datasets.Split.TRAIN, gen_kwargs={"filepath": downloaded_files["train"]})]
 
     def _generate_examples(self, filepath):
-        with open(filepath, 'r', encoding="utf-8") as file:
-            i = -1
-            for line in file:
-                i += 1
-                yield i, json.loads(line)
+        with open(filepath, 'rb') as file:
+            for i, line in enumerate(file):
+                yield i, _decoder(line)

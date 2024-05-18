@@ -1,9 +1,29 @@
 ## Changelog 🔄
-All notable changes to the Corpus will be documented here. This project adheres to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) and [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+All notable changes to the Corpus will be documented here. This project adheres to [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) and [Semantic Versioning](https://semver.org/spec/v2.0.0.html). Additionally, from version 4.0.0 onwards, the Corpus' versioning adheres to the following policy:
+1. Major releases are for when:
+    - The file, compression, serialisation or storage format of the Corpus has changed (eg, the Corpus is now stored as multi-part newline-delimited lz4-compressed jsonl files); or
+    - Fields have been added, removed, renamed, reordered, have had their types changed or have otherwise been modified.
+2. Minor releases are for when:
+    - New sources have been added to the Corpus;
+    - Sources have been removed from the Corpus;
+    - The entire Corpus has been rescraped; or
+    - The way in which documents and/or their metadata have been extracted has changed beyond bug fixes (eg, DOCs are now used to obtain documents' text instead of DOCXs, spellchecking is now used to correct potential OCR errors, etc...).
+3. Patch releases are for when:
+    - New documents from pre-existing sources have been added to the Corpus;
+    - Documents no longer in force or that are now unavailable have been removed from the Corpus; or
+    - Documents and/or their metadata have been updated to conform to the Corpus' schema (ie, where errors have been corrected).
+
+### [5.0.0] - 2024-05-18
+#### Added
+- Added the `when_scraped` field.
+
+#### Changed
+- Switched from storing documents as dictionaries to arrays in order to speed up their serialisation and deserialisation and also to reduce the Corpus' memory footprint.
+- Recollected the entire Corpus on 17 and 18 May 2024.
 
 ### [4.2.1] - 2024-02-17
 #### Changed
-- Recollected the Corpus on 10 February 2024.
+- Updated the Corpus on 10 February 2024.
 
 #### Removed
 - Removed Commonwealth bills as they are not longer available from the [Federal Register of Legislation](https://www.legislation.gov.au/).
@@ -76,7 +96,7 @@ All notable changes to the Corpus will be documented here. This project adheres 
 
 [4.2.1]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/fe0cd918dbe0a1fb5afe09cfa682ec3dbc1b94ca
 [4.2.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/54261f2eedc37e2e8ce4ba355e5c600f8ae5907e
-[4.1.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/commit/6ed009f742004ae8849c139bdf5ac0d830ce63f4
+[4.1.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/6ed009f742004ae8849c139bdf5ac0d830ce63f4
 [4.0.1]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/4f54b0696190455b3f4c5651bef721057da15b7b
 [4.0.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/2e7de080bf16c19f155800d80aeceb3199a90434
 [3.1.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/141dea6c759627e0145a5e822d43cbd82da0e074
