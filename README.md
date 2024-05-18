@@ -35,8 +35,12 @@ tags:
 - australia
 language_details: en-AU, en-GB
 viewer: true
-dataset_info:
+configs:
 - config_name: default
+  data_files:
+  - split: train
+    path: corpus.jsonl
+dataset_info:
   features:
   - name: version_id
     dtype: string
