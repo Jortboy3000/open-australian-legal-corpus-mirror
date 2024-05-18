@@ -13,6 +13,10 @@ All notable changes to the Corpus will be documented here. This project adheres 
     - Documents no longer in force or that are now unavailable have been removed from the Corpus; or
     - Documents and/or their metadata have been updated to conform to the Corpus' schema (ie, where errors have been corrected).
 
+### [6.0.0] - 2024-05-18
+#### Changed
+- Switched from storing documents as arrays back to dictionaries as the slightly reduced memory footprint of the Corpus is not worth breaking the API and making it difficult to incorporate changes to fields after future revisions.
+
 ### [5.0.0] - 2024-05-18
 #### Added
 - Added the `when_scraped` field.

@@ -35,8 +35,14 @@ tags:
 - australia
 language_details: en-AU, en-GB
 viewer: true
+configs:
+- config_name: corpus
+  data_files:
+    - split: corpus
+      path: "corpus.jsonl"
+  default: true
 dataset_info:
-- config_name: default
+- config_name: corpus
   features:
   - name: version_id
     dtype: string
@@ -55,16 +61,13 @@ dataset_info:
   - name: text
     dtype: string
   splits:
-  - name: train
-    num_bytes: 19046846156
+  - name: corpus
     num_examples: 220621
-  download_size: 19106844698
-  dataset_size: 19046846156
 ---
 <!-- To update the above `dataset_info` section, please run the following command: `datasets-cli test open_australian_legal_corpus.py --save_info --all_configs`. -->
 
 # **Open Australian Legal Corpus ‍⚖️**
-<a href="https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus" alt="Release"><img src="https://img.shields.io/badge/release-v5.0.0-green"></a>
+<a href="https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus" alt="Release"><img src="https://img.shields.io/badge/release-v6.0.0-green"></a>
 
 The Open Australian Legal Corpus is the first and only multijurisdictional open corpus of Australian legislative and judicial documents.
 
@@ -85,7 +88,7 @@ import msgspec
 
 from typing import Generator
 
-class Doc(msgspec.Struct, frozen = True, array_like = True):
+class Doc(msgspec.Struct, frozen = True):
     version_id: str
     type: str
     jurisdiction: str
@@ -115,7 +118,9 @@ If you wish to load the Corpus with Datasets, you may do so by running the follo
 ```python
 from datasets import load_dataset
 
-corpus = load_dataset('umarbutler/open_australian_legal_corpus', split='train', streaming=True) # Set `streaming` to `False` if you wish to load the entire corpus into memory.
+corpus = load_dataset('umarbutler/open_australian_legal_corpus', split='corpus', streaming=True) # Set `streaming` to `False` if you wish to load the entire corpus into memory.
+doc = next(iter(corpus))
+print(doc['citation'])
 ```
 
 ## Statistics 📊
@@ -136,22 +141,17 @@ A breakdown of the number of documents by type and source is provided below:
 | **Total**                         | **8,023**               | **24,887**                | **2,463** | **185,248**   | **220,621** |
 
 ## Structure 🗂️
-The Corpus is stored in [`corpus.jsonl`](corpus.jsonl), a json lines file where every line, including the first line, is an array representing a document consisting of seven required, string-valued fields:
-| Index | Field | Description |
-| --- | --- | --- |
-| 0 | version_id | A unique identifier for the latest known version of the document. |
-| 1 | type | The type of the document. Possible values are `primary_legislation`, `secondary_legislation`, `bill` and `decision`. |
-| 2 | jurisdiction | The jurisdiction of the document. Possible values are `commonwealth`, `new_south_wales`, `queensland`, `western_australia`, `south_australia`, `tasmania` and `norfolk_island`. |
-| 3 | source | The source of the document. Possible values are `federal_register_of_legislation`, `federal_court_of_australia`, `high_court_of_australia`, `nsw_caselaw`, `nsw_legislation`, `queensland_legislation`, `western_australian_legislation`, `south_australian_legislation` and `tasmanian_legislation`. |
-| 4 | citation | The title of the document with, in the case of legislation and bills, an abbreviated form of the document's jurisdiction enclosed in parentheses appended. |
-| 5 | url | A hyperlink to the latest known version of the document. |
-| 6 | when_scraped | The ISO 8601 time zone aware timestamp of when the document was scraped (`YYYY-MM-DDTHH:MM:SS±HH:MM`). |
-| 7 | text | The text of the latest known version of the document. |
-
-An example line in `corpus.jsonl` is as follows:
-```json
-["federal_register_of_legislation:C2004Q00685", "primary_legislation", "commonwealth", "federal_register_of_legislation", "Commonwealth of Australia Constitution Act 1977 (Cth)", "https://www.legislation.gov.au/C2004Q00685/1977-07-29/text", "2024-05-16T23:59:44.965193+10:00", "WHEREAS the people of New South Wales, Victoria, South Australia, Queensland, and Tasmania, humbly relying on the blessing of Almighty God..."]
-```
+The Corpus is stored in [`corpus.jsonl`](corpus.jsonl), a json lines file where each line is a dictionary representing a document consisting of seven required, string-valued fields:
+| Field | Description |
+| --- | --- |
+| version_id | A unique identifier for the latest known version of the document. |
+| type | The type of the document. Possible values are `primary_legislation`, `secondary_legislation`, `bill` and `decision`. |
+| jurisdiction | The jurisdiction of the document. Possible values are `commonwealth`, `new_south_wales`, `queensland`, `western_australia`, `south_australia`, `tasmania` and `norfolk_island`. |
+| source | The source of the document. Possible values are `federal_register_of_legislation`, `federal_court_of_australia`, `high_court_of_australia`, `nsw_caselaw`, `nsw_legislation`, `queensland_legislation`, `western_australian_legislation`, `south_australian_legislation` and `tasmanian_legislation`. |
+| citation | The title of the document with, in the case of legislation and bills, an abbreviated form of the document's jurisdiction enclosed in parentheses appended. |
+| url | A hyperlink to the latest known version of the document. |
+| when_scraped | The ISO 8601 time zone aware timestamp of when the document was scraped (`YYYY-MM-DDTHH:MM:SS±HH:MM`). |
+| text | The text of the latest known version of the document. |
 
 ## Collection 📥
 Documents were sourced from the [Federal Register of Legislation](https://www.legislation.gov.au/), [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search), [High Court of Australia](https://eresources.hcourt.gov.au/), [NSW Caselaw](https://www.caselaw.nsw.gov.au/), [NSW Legislation](https://legislation.nsw.gov.au/), [Queensland Legislation](https://www.legislation.qld.gov.au/), [Western Australian Legislation](https://www.legislation.wa.gov.au/), [South Australian Legislation](https://www.legislation.sa.gov.au/) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/) databases.
@@ -205,7 +205,7 @@ If you've relied on the Corpus for your work, please cite:
     year = {2024},
     title = {Open Australian Legal Corpus},
     publisher = {Hugging Face},
-    version = {5.0.0},
+    version = {6.0.0},
     doi = {10.57967/hf/1771},
     url = {https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus}
 }
