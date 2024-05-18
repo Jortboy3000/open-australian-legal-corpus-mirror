@@ -41,6 +41,7 @@ configs:
   - split: train
     path: corpus.jsonl
 dataset_info:
+- config_name: default
   features:
   - name: version_id
     dtype: string
