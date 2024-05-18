@@ -109,7 +109,7 @@ def stream_oalc(path: str = 'corpus.jsonl') -> Generator[Doc, None, None]:
         for line in file:
             yield decoder(line)
 
-corpus = stream_oalc() # Change this to `corpus = load_oalc()` if you wish to load the entire Corpus into memory.
+corpus = stream_oalc() # Use `load_oalc()` if you wish to load the entire Corpus into memory.
 doc = next(iter(corpus))
 print(doc.citation)
 ```
