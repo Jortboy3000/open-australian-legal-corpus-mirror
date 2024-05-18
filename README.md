@@ -119,7 +119,7 @@ If you wish to load the Corpus with Datasets, you may do so by running the follo
 ```python
 from datasets import load_dataset
 
-corpus = load_dataset('umarbutler/open_australian_legal_corpus', split='train', streaming=True, trust_remote_code=True) # Set `streaming` to `False` if you wish to load the entire corpus into memory.
+corpus = load_dataset('umarbutler/open_australian_legal_corpus', split='train', streaming=True) # Set `streaming` to `False` if you wish to load the entire corpus into memory.
 ```
 
 ## Statistics 📊
