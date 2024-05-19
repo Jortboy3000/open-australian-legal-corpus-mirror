@@ -118,7 +118,7 @@ If you wish to load the Corpus with Datasets, you may do so by running the follo
 ```python
 from datasets import load_dataset
 
-corpus = load_dataset('umarbutler/open_australian_legal_corpus', split='corpus', streaming=True) # Set `streaming` to `False` if you wish to load the entire corpus into memory.
+corpus = load_dataset('umarbutler/open-australian-legal-corpus', split='corpus', streaming=True) # Set `streaming` to `False` if you wish to load the entire corpus into memory.
 doc = next(iter(corpus))
 print(doc['citation'])
 ```
@@ -206,7 +206,7 @@ If you've relied on the Corpus for your work, please cite:
     title = {Open Australian Legal Corpus},
     publisher = {Hugging Face},
     version = {6.0.0},
-    doi = {10.57967/hf/2255},
+    doi = {10.57967/hf/1771},
     url = {https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus}
 }
 ```
