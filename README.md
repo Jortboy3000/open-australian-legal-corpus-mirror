@@ -80,41 +80,7 @@ To ensure its accessibility to as wide an audience as possible, the Corpus and a
 Those interested in learning more about the Corpus are encouraged to read Umar Butler's accompanying article, [*How I built the largest open database of Australian law*](https://umarbutler.com/how-i-built-the-largest-open-database-of-australian-law/).
 
 ## Usage 👩‍💻
-The Corpus may be streamed or loaded either manually or via the [Hugging Face Datasets](https://huggingface.co/docs/datasets/index) Python library. You are advised to load the Corpus manually as it is significantly faster and far more memory efficient than Datasets, although a little less convenient.
-
-To load the Corpus manually, pip install [`msgspec`](https://github.com/jcrist/msgspec), download [`corpus.jsonl`](corpus.jsonl) and then run the following code:
-```python
-import msgspec
-
-from typing import Generator
-
-class Doc(msgspec.Struct, frozen = True):
-    version_id: str
-    type: str
-    jurisdiction: str
-    source: str
-    citation: str
-    url: str
-    when_scraped: str
-    text: str
-
-decoder = msgspec.json.Decoder(Doc).decode
-
-def load_oalc(path: str = 'corpus.jsonl') -> list[Doc]:
-    with open(path, 'rb') as file:
-        return [decoder(line) for line in file]
-
-def stream_oalc(path: str = 'corpus.jsonl') -> Generator[Doc, None, None]:
-    with open(path, 'rb') as file:
-        for line in file:
-            yield decoder(line)
-
-corpus = stream_oalc() # Use `load_oalc()` if you wish to load the entire Corpus into memory.
-doc = next(iter(corpus))
-print(doc.citation)
-```
-
-If you wish to load the Corpus with Datasets, you may do so by running the following code:
+The below code snippet illustrates how the Corpus may be streamed or loaded with the [Hugging Face Datasets](https://huggingface.co/docs/datasets/index) Python library:
 ```python
 from datasets import load_dataset
 
