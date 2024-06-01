@@ -13,6 +13,23 @@ All notable changes to the Corpus will be documented here. This project adheres 
     - Documents no longer in force or that are now unavailable have been removed from the Corpus; or
     - Documents and/or their metadata have been updated to conform to the Corpus' schema (ie, where errors have been corrected).
 
+### [7.0.0] - 2024-06-01
+### Added
+- Added the `date` field.
+- Added the `mime` field for storing the original MIME type of documents.
+- Began lightly cleaning texts.
+- Added roughly 5.3k documents from the Federal Register of Legislation database that had been missed due to a likely bug in the database.
+
+### Changed
+- Recollected the entire Corpus between 25 May and 1 June 2024 with version [3.0.0](https://github.com/umarbutler/open-australian-legal-corpus-creator/releases/tag/v3.0.0) of the [Open Australian Legal Corpus Creator](https://github.com/umarbutler/open-australian-legal-corpus-creator).
+- Started lightly cleaning texts.
+- Suffixed the ids of documents in the Western Australian legislation database with their version ids, delimited by a slash, in order to make it easier to track changes to documents.
+- Started OCRing PDFs instead of using `pdfplumber` as most were poorly OCR'd.
+
+### Removed
+- Began filtering out documents with texts that, after being cleaned and stripped of non-alphabetic characters, are less than 9 characters long.
+- Improved the removal of empty and restricted decisions from the NSW Caselaw.
+
 ### [6.0.0] - 2024-05-18
 #### Changed
 - Switched from storing documents as arrays back to dictionaries as the slightly reduced memory footprint of the Corpus is not worth breaking the API and making it difficult to incorporate changes to fields after future revisions.
