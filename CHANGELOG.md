@@ -13,6 +13,13 @@ All notable changes to the Corpus will be documented here. This project adheres 
     - Documents no longer in force or that are now unavailable have been removed from the Corpus; or
     - Documents and/or their metadata have been updated to conform to the Corpus' schema (ie, where errors have been corrected).
 
+### [7.0.1] - 2024-06-08
+### Added
+- Added the full text of ~2k documents from the Federal Register of Legislation database that, due to an error with the database, had their full texts set to 'The service is unavailable.'.
+
+### Changed
+- Updated the Corpus on 7–8 June 2024 with version [3.0.0](https://github.com/umarbutler/open-australian-legal-corpus-creator/releases/tag/v3.0.0) of the [Open Australian Legal Corpus Creator](https://github.com/umarbutler/open-australian-legal-corpus-creator).
+
 ### [7.0.0] - 2024-06-01
 ### Added
 - Added the `date` field.
