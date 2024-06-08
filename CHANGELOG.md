@@ -122,6 +122,7 @@ All notable changes to the Corpus will be documented here. This project adheres 
 - Added 97,750 texts collected from the [Federal Register of Legislation](https://www.legislation.gov.au/), [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search), [NSW Legislation](https://legislation.nsw.gov.au/), [Queensland Legislation](https://www.legislation.qld.gov.au/), [Western Australian Legislation](https://www.legislation.wa.gov.au/), [South Australian Legislation](https://www.legislation.sa.gov.au/) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/) databases.
 - Created the `text`, `type`, `source` and `url` fields.
 
+[7.0.1]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/afe3d17ae8e59ef33750f47386023bf9020383b1
 [7.0.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/e36b7a46953fd09e266876081bcc67f085efb9d4
 [6.0.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/190ddc7ec593a5b9c269002b96aab72cb238c255
 [5.0.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/8c254439062d042a2bfc01739ee645096d0cef4d
