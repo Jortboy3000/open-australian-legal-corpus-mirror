@@ -86,9 +86,8 @@ The below code snippet illustrates how the Corpus may be streamed or loaded with
 ```python
 from datasets import load_dataset
 
-corpus = load_dataset('umarbutler/open-australian-legal-corpus', split='corpus', streaming=True) # Set `streaming` to `False` if you wish to load the entire corpus into memory.
-doc = next(iter(corpus))
-print(doc['citation'])
+corpus = load_dataset('umarbutler/open-australian-legal-corpus', split='corpus', keep_in_memory=False) # Set `keep_in_memory` to `True` if you wish to load the entire corpus into memory.
+print(corpus[0]['citation'])
 ```
 
 ## Statistics 📊
