@@ -13,6 +13,10 @@ All notable changes to the Corpus will be documented here. This project adheres 
     - Documents no longer in force or that are now unavailable have been removed from the Corpus; or
     - Documents and/or their metadata have been updated to conform to the Corpus' schema (ie, where errors have been corrected).
 
+### [7.0.2] - 2024-07-23
+### Changed
+- Updated the Corpus on 22–23 July 2024 with version [3.0.0](https://github.com/umarbutler/open-australian-legal-corpus-creator/releases/tag/v3.0.0) of the [Open Australian Legal Corpus Creator](https://github.com/umarbutler/open-australian-legal-corpus-creator).
+
 ### [7.0.1] - 2024-06-08
 ### Added
 - Added the full text of ~2k documents from the Federal Register of Legislation database that, due to an error with the database, had their full texts set to 'The service is unavailable.'.
@@ -122,6 +126,7 @@ All notable changes to the Corpus will be documented here. This project adheres 
 - Added 97,750 texts collected from the [Federal Register of Legislation](https://www.legislation.gov.au/), [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search), [NSW Legislation](https://legislation.nsw.gov.au/), [Queensland Legislation](https://www.legislation.qld.gov.au/), [Western Australian Legislation](https://www.legislation.wa.gov.au/), [South Australian Legislation](https://www.legislation.sa.gov.au/) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/) databases.
 - Created the `text`, `type`, `source` and `url` fields.
 
+[7.0.2]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v7.0.2
 [7.0.1]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v7.0.1
 [7.0.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v7.0.0
 [6.0.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v6.0.0

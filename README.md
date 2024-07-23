@@ -66,14 +66,14 @@ dataset_info:
     dtype: string
   splits:
   - name: corpus
-    num_examples: 227_488
+    num_examples: 228_826
 ---
 # **Open Australian Legal Corpus ‍⚖️**
-<a href="https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus" alt="Release"><img src="https://img.shields.io/badge/release-v7.0.1-green"></a>
+<a href="https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus" alt="Release"><img src="https://img.shields.io/badge/release-v7.0.2-green"></a>
 
 The Open Australian Legal Corpus is the first and only multijurisdictional open corpus of Australian legislative and judicial documents.
 
-Comprised of 227,488 texts totalling over 70 million lines and 1.4 billion tokens, the Corpus includes every in force statute and regulation in the Commonwealth, New South Wales, Queensland, Western Australia, South Australia, Tasmania and Norfolk Island, in addition to thousands of bills and hundreds of thousands of court and tribunal decisions.
+Comprised of 228,826 texts totalling over 70 million lines and 1.4 billion tokens, the Corpus includes every in force statute and regulation in the Commonwealth, New South Wales, Queensland, Western Australia, South Australia, Tasmania and Norfolk Island, in addition to thousands of bills and hundreds of thousands of court and tribunal decisions.
 
 As the largest free and open database of its kind to date, the Corpus is intended to progress the burgeoning field of legal AI research in Australia by allowing researchers to pretrain and finetune machine learning models for downstream natural language processing tasks applied to the Australian legal domain such as document classification, summarisation, information retrieval and question answering.
 
@@ -91,21 +91,23 @@ print(corpus[0]['citation'])
 ```
 
 ## Statistics 📊
-The Corpus is comprised of 227,488 documents, totalling 78,948,987 lines and 1,424,798,660 tokens.
+The Corpus is comprised of 228,826 documents, totalling 79,159,706 lines and 1,431,651,232 tokens.
+
+208,437 (91.09%) documents were sourced from HTML files, 15,847 (6.93%) from PDFs, 2,813 (1.23%) from Word documents and 1,729 (0.76%) from RTFs.
 
 A breakdown of the number of documents by type and source is provided below:
 | Source                            | Primary Legislation     | Secondary Legislation     | Bills     | Decisions     | **Total**   |
 | :-------------------------------- | ----------------------: | ------------------------: | --------: | ------------: | ----------: |
-| Federal Register of Legislation   | 4,733                   | 26,300                    |           |               | **31,033**  |
-| Federal Court of Australia        |                         |                           |           | 62,558        | **62,558**  |
-| High Court of Australia           |                         |                           |           | 9,452         | **9,452**   |
-| NSW Caselaw                       |                         |                           |           | 113,591       | **113,591** |
-| NSW Legislation                   | 1,423                   | 798                       |           |               | **2,221**   |
-| Queensland Legislation            | 571                     | 428                       | 2,277     |               | **3,276**   |
-| Western Australian Legislation    | 817                     | 754                       |           |               | **1,571**   |
-| South Australian Legislation      | 566                     | 492                       | 196       |               | **1,254**   |
-| Tasmanian Legislation             | 856                     | 1,676                     |           |               | **2,532**   |
-| **Total**                         | **8,966**               | **30,448**                | **2,473** | **185,601**   | **227,488** |
+| Federal Register of Legislation   | 4,758                   | 26,784                    |           |               | **31,542**  |
+| Federal Court of Australia        |                         |                           |           | 62,778        | **62,778**  |
+| High Court of Australia           |                         |                           |           | 9,454         | **9,454**   |
+| NSW Caselaw                       |                         |                           |           | 114,187       | **114,187** |
+| NSW Legislation                   | 1,430                   | 798                       |           |               | **2,228**   |
+| Queensland Legislation            | 573                     | 432                       | 2,285     |               | **3,290**   |
+| Western Australian Legislation    | 813                     | 750                       |           |               | **1,563**   |
+| South Australian Legislation      | 566                     | 479                       | 201       |               | **1,246**   |
+| Tasmanian Legislation             | 854                     | 1,684                     |           |               | **2,538**   |
+| **Total**                         | **8,994**               | **30,927**                | **2,486** | **186,419**   | **228,826** |
 
 ## Structure 🗂️
 The Corpus is stored in [`corpus.jsonl`](corpus.jsonl), a json lines file where each line is a dictionary representing a document consisting of nine fields:
@@ -130,15 +132,15 @@ Documents were sourced from the [Federal Register of Legislation](https://www.le
 The below table provides the date each source was last updated and the types of documents collected:
 | Source | Date | Documents |
 | --- | --- | --- |
-| [Federal Register of Legislation](https://www.legislation.gov.au/) | 7–8 June 2024 | <ul><li>The most recent versions of all in force acts and the Constitution (primary legislation); and</li> <li>The most recent versions of all in force legislative instruments, notifiable instruments, administrative arrangements orders and prerogative instruments (secondary legislation).</li></ul> |
-| [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search) | 7–8 June 2024 | <ul><li>All decisions of the Federal Court of Australia, Industrial Relations Court of Australia, Australian Competition Tribunal, Copyright Tribunal, Defence Force Discipline Appeal Tribunal, Federal Police Disciplinary Tribunal, Trade Practices Tribunal and Supreme Court of Norfolk Island.</li></ul> |
-| [High Court of Australia](https://eresources.hcourt.gov.au/) | 7–8 June 2024 | <ul><li>All decisions of the High Court of Australia.</li></ul> |
-| [NSW Caselaw](https://www.caselaw.nsw.gov.au/) | 7–8 June 2024 | <ul><li>All decisions of the NSW Children's Court, Compensation Court, Court of Appeal, Court of Criminal Appeal, District Court, Drug Court, Industrial Relations Commission, Land and Environment Court, Local Court, Supreme Court, Administrative Decisions Tribunal, Civil and Administrative Tribunal, Dust Diseases Tribunal, Equal Opportunity Tribunal, Fair Trading Tribunal, Legal Services Tribunal, Medical Tribunal and Transport Appeals Boards.</li></ul> |
-| [NSW Legislation](https://legislation.nsw.gov.au/) | 7–8 June 2024 | <ul><li>The most recent versions of all in force public and private acts (primary legislation); and</li> <li>The most recent versions of all in force statutory instruments and environmental planning instruments (secondary legislation).</li></ul> |
-| [Queensland Legislation](https://www.legislation.qld.gov.au/) | 7–8 June 2024 | <ul><li>The most recent versions of all in force acts (primary legislation);</li> <li>The most recent versions of all in force statutory instruments (secondary legislation); and</li> <li>The as introduced versions of all bills.</li></ul> |
-| [Western Australian Legislation](https://www.legislation.wa.gov.au/) | 7–8 June 2024 | <ul><li>The most recent versions of all in force acts (primary legislation); and</li> <li>The most recent versions of all in force subsidiary legislation (secondary legislation).</li></ul> |
-| [South Australian Legislation](https://www.legislation.sa.gov.au/) | 7–8 June 2024 | <ul><li>The most recent versions of all in force acts (primary legislation); and</li> <li>The most recent versions of all in force proclamations, policies and regulations (secondary legislation).</li></ul> |
-| [Tasmanian Legislation](https://www.legislation.tas.gov.au/) | 7–8 June 2024 | <ul><li>The most recent versions of all in force acts (primary legislation); and</li> <li>The most recent versions of all in force statutory rules (secondary legislation).</li></ul> |
+| [Federal Register of Legislation](https://www.legislation.gov.au/) | 22–23 July 2024 | <ul><li>The most recent versions of all in force acts and the Constitution (primary legislation); and</li> <li>The most recent versions of all in force legislative instruments, notifiable instruments, administrative arrangements orders and prerogative instruments (secondary legislation).</li></ul> |
+| [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search) | 22–23 July 2024 | <ul><li>All decisions of the Federal Court of Australia, Industrial Relations Court of Australia, Australian Competition Tribunal, Copyright Tribunal, Defence Force Discipline Appeal Tribunal, Federal Police Disciplinary Tribunal, Trade Practices Tribunal and Supreme Court of Norfolk Island.</li></ul> |
+| [High Court of Australia](https://eresources.hcourt.gov.au/) | 22–23 July 2024 | <ul><li>All decisions of the High Court of Australia.</li></ul> |
+| [NSW Caselaw](https://www.caselaw.nsw.gov.au/) | 22–23 July 2024 | <ul><li>All decisions of the NSW Children's Court, Compensation Court, Court of Appeal, Court of Criminal Appeal, District Court, Drug Court, Industrial Relations Commission, Land and Environment Court, Local Court, Supreme Court, Administrative Decisions Tribunal, Civil and Administrative Tribunal, Dust Diseases Tribunal, Equal Opportunity Tribunal, Fair Trading Tribunal, Legal Services Tribunal, Medical Tribunal and Transport Appeals Boards.</li></ul> |
+| [NSW Legislation](https://legislation.nsw.gov.au/) | 22–23 July 2024 | <ul><li>The most recent versions of all in force public and private acts (primary legislation); and</li> <li>The most recent versions of all in force statutory instruments and environmental planning instruments (secondary legislation).</li></ul> |
+| [Queensland Legislation](https://www.legislation.qld.gov.au/) | 22–23 July 2024 | <ul><li>The most recent versions of all in force acts (primary legislation);</li> <li>The most recent versions of all in force statutory instruments (secondary legislation); and</li> <li>The as introduced versions of all bills.</li></ul> |
+| [Western Australian Legislation](https://www.legislation.wa.gov.au/) | 22–23 July 2024 | <ul><li>The most recent versions of all in force acts (primary legislation); and</li> <li>The most recent versions of all in force subsidiary legislation (secondary legislation).</li></ul> |
+| [South Australian Legislation](https://www.legislation.sa.gov.au/) | 22–23 July 2024 | <ul><li>The most recent versions of all in force acts (primary legislation); and</li> <li>The most recent versions of all in force proclamations, policies and regulations (secondary legislation).</li></ul> |
+| [Tasmanian Legislation](https://www.legislation.tas.gov.au/) | 22–23 July 2024 | <ul><li>The most recent versions of all in force acts (primary legislation); and</li> <li>The most recent versions of all in force statutory rules (secondary legislation).</li></ul> |
 
 The code used to create and update the Corpus can be found [here](https://github.com/umarbutler/open-australian-legal-corpus-creator).
 
@@ -174,7 +176,7 @@ If you've relied on the Corpus for your work, please cite:
     year = {2024},
     title = {Open Australian Legal Corpus},
     publisher = {Hugging Face},
-    version = {7.0.1},
+    version = {7.0.2},
     doi = {10.57967/hf/2427},
     url = {https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus}
 }
