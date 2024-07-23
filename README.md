@@ -177,7 +177,7 @@ If you've relied on the Corpus for your work, please cite:
     title = {Open Australian Legal Corpus},
     publisher = {Hugging Face},
     version = {7.0.2},
-    doi = {10.57967/hf/2427},
+    doi = {10.57967/hf/2758},
     url = {https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus}
 }
 ```
