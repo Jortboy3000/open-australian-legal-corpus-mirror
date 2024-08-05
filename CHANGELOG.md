@@ -13,6 +13,13 @@ All notable changes to the Corpus will be documented here. This project adheres 
     - Documents no longer in force or that are now unavailable have been removed from the Corpus; or
     - Documents and/or their metadata have been updated to conform to the Corpus' schema (ie, where errors have been corrected).
 
+## [7.0.4] - 2024-08-05
+### Fixed
+- Rescraped all documents from the Federal Register of Legislation database after fixing a bug with the [Open Australian Legal Corpus Creator](https://github.com/umarbutler/open-australian-legal-corpus-creator) that caused only the first volume of multivolume documents available as HTML files to be scraped instead of all volumes.
+
+### Changed
+- Updated the Corpus on 4–5 August 2024 with version [3.0.3](https://github.com/umarbutler/open-australian-legal-corpus-creator/releases/tag/v3.0.3) of the [Open Australian Legal Corpus Creator](https://github.com/umarbutler/open-australian-legal-corpus-creator).
+
 ## [7.0.3] - 2024-07-27
 ### Fixed
 - Rescraped all documents from the Federal Register of Legislation database after fixing a bug with the [Open Australian Legal Corpus Creator](https://github.com/umarbutler/open-australian-legal-corpus-creator) that caused the oldest rather than latest versions of documents not available as HTML files to be included in the Corpus.
@@ -133,6 +140,7 @@ All notable changes to the Corpus will be documented here. This project adheres 
 - Added 97,750 texts collected from the [Federal Register of Legislation](https://www.legislation.gov.au/), [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search), [NSW Legislation](https://legislation.nsw.gov.au/), [Queensland Legislation](https://www.legislation.qld.gov.au/), [Western Australian Legislation](https://www.legislation.wa.gov.au/), [South Australian Legislation](https://www.legislation.sa.gov.au/) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/) databases.
 - Created the `text`, `type`, `source` and `url` fields.
 
+[7.0.4]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v7.0.4
 [7.0.3]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v7.0.3
 [7.0.2]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v7.0.2
 [7.0.1]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v7.0.1
