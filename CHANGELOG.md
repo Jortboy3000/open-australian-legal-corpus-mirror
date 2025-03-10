@@ -13,30 +13,41 @@ All notable changes to the Corpus will be documented here. This project adheres 
     - Documents no longer in force or that are now unavailable have been removed from the Corpus; or
     - Documents and/or their metadata have been updated to conform to the Corpus' schema (ie, where errors have been corrected).
 
+## [7.1.0] - 2025-03-10
+## Fixed
+- Fixed Unicode encoding errors.
+- Removed all control characters from texts apart from newlines and tabs.
+- Fixed newlines that had been added and removed during cleaning.
+
+## Changed
+- Updated the Corpus on 10 March 2025 with version [3.1.0](https://github.com/isaacus-dev/open-australian-legal-corpus-creator/releases/tag/v3.1.0) of the [Open Australian Legal Corpus Creator](https://github.com/isaacus-dev/open-australian-legal-corpus-creator).
+- Transferred the Open Australian Legal Corpus to Isaacus.
+- Updated repository and other links to point to the new Isaacus GitHub and Hugging Face organization pages.
+
 ## [7.0.4] - 2024-08-05
 ### Fixed
-- Rescraped all documents from the Federal Register of Legislation database after fixing a bug with the [Open Australian Legal Corpus Creator](https://github.com/umarbutler/open-australian-legal-corpus-creator) that caused only the first volume of multivolume documents available as HTML files to be scraped instead of all volumes.
+- Rescraped all documents from the Federal Register of Legislation database after fixing a bug with the [Open Australian Legal Corpus Creator](https://github.com/isaacus-dev/open-australian-legal-corpus-creator) that caused only the first volume of multivolume documents available as HTML files to be scraped instead of all volumes.
 
 ### Changed
-- Updated the Corpus on 4–5 August 2024 with version [3.0.3](https://github.com/umarbutler/open-australian-legal-corpus-creator/releases/tag/v3.0.3) of the [Open Australian Legal Corpus Creator](https://github.com/umarbutler/open-australian-legal-corpus-creator).
+- Updated the Corpus on 4–5 August 2024 with version [3.0.3](https://github.com/isaacus-dev/open-australian-legal-corpus-creator/releases/tag/v3.0.3) of the [Open Australian Legal Corpus Creator](https://github.com/isaacus-dev/open-australian-legal-corpus-creator).
 
 ## [7.0.3] - 2024-07-27
 ### Fixed
-- Rescraped all documents from the Federal Register of Legislation database after fixing a bug with the [Open Australian Legal Corpus Creator](https://github.com/umarbutler/open-australian-legal-corpus-creator) that caused the oldest rather than latest versions of documents not available as HTML files to be included in the Corpus.
+- Rescraped all documents from the Federal Register of Legislation database after fixing a bug with the [Open Australian Legal Corpus Creator](https://github.com/isaacus-dev/open-australian-legal-corpus-creator) that caused the oldest rather than latest versions of documents not available as HTML files to be included in the Corpus.
 
 ### Changed
-- Updated the Corpus on 26 July 2024 with version [3.0.1](https://github.com/umarbutler/open-australian-legal-corpus-creator/releases/tag/v3.0.1) of the [Open Australian Legal Corpus Creator](https://github.com/umarbutler/open-australian-legal-corpus-creator).
+- Updated the Corpus on 26 July 2024 with version [3.0.1](https://github.com/isaacus-dev/open-australian-legal-corpus-creator/releases/tag/v3.0.1) of the [Open Australian Legal Corpus Creator](https://github.com/isaacus-dev/open-australian-legal-corpus-creator).
 
 ## [7.0.2] - 2024-07-23
 ### Changed
-- Updated the Corpus on 22–23 July 2024 with version [3.0.0](https://github.com/umarbutler/open-australian-legal-corpus-creator/releases/tag/v3.0.0) of the [Open Australian Legal Corpus Creator](https://github.com/umarbutler/open-australian-legal-corpus-creator).
+- Updated the Corpus on 22–23 July 2024 with version [3.0.0](https://github.com/isaacus-dev/open-australian-legal-corpus-creator/releases/tag/v3.0.0) of the [Open Australian Legal Corpus Creator](https://github.com/isaacus-dev/open-australian-legal-corpus-creator).
 
 ## [7.0.1] - 2024-06-08
 ### Added
 - Added the full text of ~2k documents from the Federal Register of Legislation database that, due to an error with the database, had their full texts set to 'The service is unavailable.'.
 
 ### Changed
-- Updated the Corpus on 7–8 June 2024 with version [3.0.0](https://github.com/umarbutler/open-australian-legal-corpus-creator/releases/tag/v3.0.0) of the [Open Australian Legal Corpus Creator](https://github.com/umarbutler/open-australian-legal-corpus-creator).
+- Updated the Corpus on 7–8 June 2024 with version [3.0.0](https://github.com/isaacus-dev/open-australian-legal-corpus-creator/releases/tag/v3.0.0) of the [Open Australian Legal Corpus Creator](https://github.com/isaacus-dev/open-australian-legal-corpus-creator).
 
 ## [7.0.0] - 2024-06-01
 ### Added
@@ -46,7 +57,7 @@ All notable changes to the Corpus will be documented here. This project adheres 
 - Added roughly 5.3k documents from the Federal Register of Legislation database that had been missed due to a likely bug in the database.
 
 ### Changed
-- Recollected the entire Corpus between 25 May and 1 June 2024 with version [3.0.0](https://github.com/umarbutler/open-australian-legal-corpus-creator/releases/tag/v3.0.0) of the [Open Australian Legal Corpus Creator](https://github.com/umarbutler/open-australian-legal-corpus-creator).
+- Recollected the entire Corpus between 25 May and 1 June 2024 with version [3.0.0](https://github.com/isaacus-dev/open-australian-legal-corpus-creator/releases/tag/v3.0.0) of the [Open Australian Legal Corpus Creator](https://github.com/isaacus-dev/open-australian-legal-corpus-creator).
 - Started lightly cleaning texts.
 - Suffixed the ids of documents in the Western Australian legislation database with their version ids, delimited by a slash, in order to make it easier to track changes to documents.
 - Started OCRing PDFs instead of using `pdfplumber` as most were poorly OCR'd.
@@ -140,19 +151,20 @@ All notable changes to the Corpus will be documented here. This project adheres 
 - Added 97,750 texts collected from the [Federal Register of Legislation](https://www.legislation.gov.au/), [Federal Court of Australia](https://www.fedcourt.gov.au/digital-law-library/judgments/search), [NSW Legislation](https://legislation.nsw.gov.au/), [Queensland Legislation](https://www.legislation.qld.gov.au/), [Western Australian Legislation](https://www.legislation.wa.gov.au/), [South Australian Legislation](https://www.legislation.sa.gov.au/) and [Tasmanian Legislation](https://www.legislation.tas.gov.au/) databases.
 - Created the `text`, `type`, `source` and `url` fields.
 
-[7.0.4]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v7.0.4
-[7.0.3]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v7.0.3
-[7.0.2]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v7.0.2
-[7.0.1]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v7.0.1
-[7.0.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v7.0.0
-[6.0.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v6.0.0
-[5.0.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v5.0.0
-[4.2.1]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v4.2.1
-[4.2.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v4.2.0
-[4.1.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v4.1.0
-[4.0.1]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v4.0.1
-[4.0.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v4.0.0
-[3.1.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v3.1.0
-[3.0.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v3.0.0
-[2.0.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v2.0.0
-[1.0.0]: https://huggingface.co/datasets/umarbutler/open-australian-legal-corpus/tree/v1.0.0
+[7.1.0]: https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/v7.1.0
+[7.0.4]: https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/v7.0.4
+[7.0.3]: https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/v7.0.3
+[7.0.2]: https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/v7.0.2
+[7.0.1]: https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/v7.0.1
+[7.0.0]: https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/v7.0.0
+[6.0.0]: https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/v6.0.0
+[5.0.0]: https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/v5.0.0
+[4.2.1]: https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/v4.2.1
+[4.2.0]: https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/v4.2.0
+[4.1.0]: https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/v4.1.0
+[4.0.1]: https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/v4.0.1
+[4.0.0]: https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/v4.0.0
+[3.1.0]: https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/v3.1.0
+[3.0.0]: https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/v3.0.0
+[2.0.0]: https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/v2.0.0
+[1.0.0]: https://huggingface.co/datasets/isaacus/open-australian-legal-corpus/tree/v1.0.0
