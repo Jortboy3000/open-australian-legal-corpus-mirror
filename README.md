@@ -175,7 +175,7 @@ If you've relied on the Corpus for your work, please cite:
     author = {Butler, Umar},
     year = {2025},
     title = {Open Australian Legal Corpus},
-    publisher = {Hugging Face},
+    publisher = {Isaacus},
     version = {7.1.0},
     doi = {10.57967/hf/2784},
     url = {https://huggingface.co/datasets/isaacus/open-australian-legal-corpus}
